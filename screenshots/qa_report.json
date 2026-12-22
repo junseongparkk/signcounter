@@ -1,0 +1,2113 @@
+{
+  "app": "SignCounter",
+  "generated_at": "2026-12-22T05:28:20+00:00",
+  "mode": "demo",
+  "viewport_matrix": [
+    "desktop 1440x900",
+    "tablet 834x1112",
+    "tablet 1194x834",
+    "mobile 390x844@2x"
+  ],
+  "total_checks": 411,
+  "passed": 411,
+  "failed": 0,
+  "note": "blob: preview teardown ERR_ABORTED events are browser-internal media cleanup and are excluded from network failures.",
+  "failures": [],
+  "checks": [
+    {
+      "name": "desktop: title",
+      "ok": true,
+      "detail": "SignCounter — Two-way ASL ↔ English counter"
+    },
+    {
+      "name": "desktop: mode badge shows DEMO PREVIEW",
+      "ok": true,
+      "detail": "DEMO PREVIEW"
+    },
+    {
+      "name": "desktop: demo ribbon visible",
+      "ok": true,
+      "detail": "DEMO PREVIEW — captions and avatar replies are simulated on this device. No audio or video leaves your browser."
+    },
+    {
+      "name": "desktop: 4 sample clips",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: 8 quick phrases",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: 2 recognition models (Glance/Gaze)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: default theme is dark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: theme toggle is a pressed-state button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: TTS toggle is OFF by default",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "name": "desktop: sticky mirror bar is hidden on desktop (two columns visible)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: two-column grid with equal-height panels",
+      "ok": true,
+      "detail": "{\"patientTop\": 132, \"staffTop\": 132, \"patientH\": 968, \"staffH\": 968, \"patientLeft\": 28, \"staffLeft\": 730}"
+    },
+    {
+      "name": "desktop: html lang=en",
+      "ok": true,
+      "detail": "en"
+    },
+    {
+      "name": "desktop: one h1 + section h2 headings",
+      "ok": true,
+      "detail": "{\"lang\": \"en\", \"h1\": 1, \"h2\": 4, \"patientLive\": \"polite\", \"staffLive\": \"polite\", \"toastRole\": \"status\", \"landmarks\": {\"header\": 1, \"main\": 1, \"footer\": 1}, \"skip\": true, \"unnamedButtons\": 0, \"labelledTextarea\": true, \"pressedModels\": [\"true\", \"false\"]}"
+    },
+    {
+      "name": "desktop: aria-live on both caption regions",
+      "ok": true,
+      "detail": "{\"lang\": \"en\", \"h1\": 1, \"h2\": 4, \"patientLive\": \"polite\", \"staffLive\": \"polite\", \"toastRole\": \"status\", \"landmarks\": {\"header\": 1, \"main\": 1, \"footer\": 1}, \"skip\": true, \"unnamedButtons\": 0, \"labelledTextarea\": true, \"pressedModels\": [\"true\", \"false\"]}"
+    },
+    {
+      "name": "desktop: toast is role=status",
+      "ok": true,
+      "detail": "status"
+    },
+    {
+      "name": "desktop: header/main/footer landmarks + skip link",
+      "ok": true,
+      "detail": "{\"header\": 1, \"main\": 1, \"footer\": 1}"
+    },
+    {
+      "name": "desktop: every visible button has an accessible name",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "desktop: textarea has a label",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: model buttons expose aria-pressed",
+      "ok": true,
+      "detail": "[\"true\", \"false\"]"
+    },
+    {
+      "name": "desktop: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "desktop home: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 1440, \"innerW\": 1440, \"bodyW\": 1440}"
+    },
+    {
+      "name": "desktop: clip 1 translates (high confidence)",
+      "ok": true,
+      "detail": "Hey, I'm confused. Can you help me?"
+    },
+    {
+      "name": "desktop: caption is large (>= 28px)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: high-confidence badge",
+      "ok": true,
+      "detail": "High confidence · Score 93/100 (relative)"
+    },
+    {
+      "name": "desktop: confidence wording shows a relative score, no percent probability",
+      "ok": true,
+      "detail": "High confidence · Score 93/100 (relative)"
+    },
+    {
+      "name": "desktop: patient job id chip is shown",
+      "ok": true,
+      "detail": "Job demo_tr_43d343fcf5"
+    },
+    {
+      "name": "desktop: simulated note shown in Demo Preview",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: low-confidence callout hidden for high confidence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: model chip shows Glance",
+      "ok": true,
+      "detail": "Model · Glance"
+    },
+    {
+      "name": "desktop: timeline shows 1 turn",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: Gaze selected",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: clip 2 translates with Gaze",
+      "ok": true,
+      "detail": "I am hungry. Can you give me food, please?"
+    },
+    {
+      "name": "desktop: model chip shows Gaze",
+      "ok": true,
+      "detail": "Model · Gaze"
+    },
+    {
+      "name": "desktop: clip 4 translates (low confidence)",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "desktop: low-confidence callout shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: low-confidence badge",
+      "ok": true,
+      "detail": "Low confidence · Score 46/100 (relative)"
+    },
+    {
+      "name": "desktop: repeat button text",
+      "ok": true,
+      "detail": "Please repeat slowly"
+    },
+    {
+      "name": "desktop: avatar repeat toggle is ON by default for the first Low (ASL-first)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: repeat toggle ON alone starts no signed avatar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: avatar repeat toggle switches off when staff opts out",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: avatar repeat toggle switches back on",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: repeat request logged to timeline",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: patient caption switches to slow-repeat guidance",
+      "ok": true,
+      "detail": "Please sign again, slowly. Face the camera and keep both hands in frame."
+    },
+    {
+      "name": "desktop: focus moves to Record sign after repeat request",
+      "ok": true,
+      "detail": "recordBtn"
+    },
+    {
+      "name": "desktop: one-click repeat request also plays the signing avatar",
+      "ok": true,
+      "detail": "hidden=False busy=True"
+    },
+    {
+      "name": "desktop: repeat avatar is labelled simulated in Demo Preview",
+      "ok": true,
+      "detail": "Simulated avatar · DEMO PREVIEW | Simulated signing avatar — “Please repeat slowly.” (DEMO PREVIEW)"
+    },
+    {
+      "name": "desktop: repeat prompt timeline entry carries its job id",
+      "ok": true,
+      "detail": "demo_gen_562f102ccc"
+    },
+    {
+      "name": "desktop: quick phrase generates avatar reply",
+      "ok": true,
+      "detail": "Take one tablet with food, twice a day."
+    },
+    {
+      "name": "desktop: avatar stage visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: avatar frame labelled as simulated",
+      "ok": true,
+      "detail": "Simulated avatar · DEMO PREVIEW"
+    },
+    {
+      "name": "desktop: staff reply simulated note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: patient caption card shows the staff message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: staff job id chip is shown",
+      "ok": true,
+      "detail": "Job demo_gen_bfab3ee550"
+    },
+    {
+      "name": "desktop: timeline now has 5 turns",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "desktop: allergy quick phrase",
+      "ok": true,
+      "detail": "Do you have any allergies to medicine?"
+    },
+    {
+      "name": "desktop: character counter updates",
+      "ok": true,
+      "detail": "62 / 500"
+    },
+    {
+      "name": "desktop: typed reply is signed",
+      "ok": true,
+      "detail": "Take this medicine after lunch, and call us if you feel dizzy."
+    },
+    {
+      "name": "desktop: timeline has 7 turns",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "name": "desktop: summary dialog opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: summary timeline has 7 turns",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "name": "desktop: checklist derives 'confirm allergies before dispensing'",
+      "ok": true,
+      "detail": "medication\nmedication instructions: explain how and when to take it\n“take one tablet with food, twice a day.”\nfrom turn 5 · staff\nallergy\nallergy question asked — the patient's answer is not recorded "
+    },
+    {
+      "name": "desktop: checklist derives 'medication instructions'",
+      "ok": true,
+      "detail": "medication\nmedication instructions: explain how and when to take it\n“take one tablet with food, twice a day.”\nfrom turn 5 · staff\nallergy\nallergy question asked — the patient's answer is not recorded "
+    },
+    {
+      "name": "desktop: checklist derives 'allergy question asked'",
+      "ok": true,
+      "detail": "medication\nmedication instructions: explain how and when to take it\n“take one tablet with food, twice a day.”\nfrom turn 5 · staff\nallergy\nallergy question asked — the patient's answer is not recorded "
+    },
+    {
+      "name": "desktop: checklist derives 'ask if the patient has questions'",
+      "ok": true,
+      "detail": "medication\nmedication instructions: explain how and when to take it\n“take one tablet with food, twice a day.”\nfrom turn 5 · staff\nallergy\nallergy question asked — the patient's answer is not recorded "
+    },
+    {
+      "name": "desktop: staff allergy question does NOT become a confirmed allergy item",
+      "ok": true,
+      "detail": "medication\nmedication instructions: explain how and when to take it\n“take one tablet with food, twice a day.”\nfrom turn 5 · staff\nallergy\nallergy question asked — the patient's answer is not recorded yet\n“do you have any allergies to medici"
+    },
+    {
+      "name": "desktop: staff safety advice does NOT become a patient symptom",
+      "ok": true,
+      "detail": "medication\nmedication instructions: explain how and when to take it\n“take one tablet with food, twice a day.”\nfrom turn 5 · staff\nallergy\nallergy question asked — the patient's answer is not recorded yet\n“do you have any allergies to medici"
+    },
+    {
+      "name": "desktop: low-confidence note present with relative-score wording",
+      "ok": true,
+      "detail": "Turn 3 had low confidence (relative score 46/100) — confirm the details with the patient before acting on them.\nTurn 7: staff gave safety or side-effect advice (\"Take this medicine after lunch, and call us if you feel dizzy.\") — not a patient-reported symptom.\nA repeat request was shown to the patient (turn 4)."
+    },
+    {
+      "name": "desktop: staff safety advice is noted as not a reported symptom",
+      "ok": true,
+      "detail": "Turn 3 had low confidence (relative score 46/100) — confirm the details with the patient before acting on them.\nTurn 7: staff gave safety or side-effect advice (\"Take this medicine after lunch, and call us if you feel dizzy.\") — not a patient-reported symptom.\nA repeat request was shown to the patient (turn 4)."
+    },
+    {
+      "name": "desktop: summary timeline shows API job ids",
+      "ok": true,
+      "detail": "1\nPatient (ASL → English)\n2:28 PM\nScore 93/100 (relative)\ndemo_tr_43d343fcf5\n\nHey, I'm confused. Can you help me?\n\n2\nPatient (ASL → English)\n2:28 PM\nScore 90/100 (relative)\ndemo_tr_6f7cbc9adc\n\nI am hungry. Can you give me food, please?\n\n3\nP"
+    },
+    {
+      "name": "desktop: summary meta shows visit id + DEMO PREVIEW",
+      "ok": true,
+      "detail": "Visit SC-20261222-V1EL · 7 turns · DEMO PREVIEW"
+    },
+    {
+      "name": "desktop summary: touch targets >= 44x44 (51 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "desktop: checklist checkbox toggles done state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: copy summary text",
+      "ok": true,
+      "detail": "toast='visit summary text copied.' clipboard_len=1977"
+    },
+    {
+      "name": "desktop: JSON export downloads",
+      "ok": true,
+      "detail": "signcounter-visit-SC-20261222-V1EL.json"
+    },
+    {
+      "name": "desktop: JSON export structure",
+      "ok": true,
+      "detail": "timeline=7 checklist=4"
+    },
+    {
+      "name": "desktop: JSON export carries job ids on timeline turns",
+      "ok": true,
+      "detail": "['demo_tr_43d343fcf5', 'demo_tr_6f7cbc9adc', 'demo_tr_18c0b7ddbb', 'demo_gen_562f102ccc', 'demo_gen_bfab3ee550', 'demo_gen_7b4a7db5ab', 'demo_gen_48f4d14ae7']"
+    },
+    {
+      "name": "desktop: JSON checklist flags no false allergy/symptom finding",
+      "ok": true,
+      "detail": "['x-med-instructions', 'q-allergy-asked', 'std-allergy', 'std-questions']"
+    },
+    {
+      "name": "desktop: JSON export carries privacy line",
+      "ok": true,
+      "detail": "Generated in this browser tab. Nothing is stored on a SignCounter server; this summary only exists until the tab is closed, unless you print or export it."
+    },
+    {
+      "name": "desktop: print CSS hides app chrome + buttons",
+      "ok": true,
+      "detail": "{\"topbar\": \"none\", \"footer\": \"none\", \"actions\": \"none\"}"
+    },
+    {
+      "name": "desktop: print PDF generated",
+      "ok": true,
+      "detail": "66122 bytes"
+    },
+    {
+      "name": "desktop: Escape closes summary dialog",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: New visit clears timeline",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: New visit resets panels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: keyboard Tab reaches a sample clip within 30 stops",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: visible 3px focus ring on keyboard focus",
+      "ok": true,
+      "detail": "{\"outlineStyle\": \"solid\", \"outlineWidth\": \"3px\", \"outlineColor\": \"rgb(255, 214, 10)\"}"
+    },
+    {
+      "name": "desktop: Enter on focused clip translates (keyboard-only)",
+      "ok": true,
+      "detail": "I am hungry. Can you give me food, please?"
+    },
+    {
+      "name": "desktop: keyboard toggles model to Gaze",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: Ctrl+Enter in composer sends reply",
+      "ok": true,
+      "detail": "Your next appointment is Tuesday at 9 AM."
+    },
+    {
+      "name": "desktop: theme toggles to light",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: light theme clip translates",
+      "ok": true,
+      "detail": "How are you?"
+    },
+    {
+      "name": "desktop: light theme staff reply",
+      "ok": true,
+      "detail": "Your prescription will be ready in 10 minutes."
+    },
+    {
+      "name": "desktop: close button closes summary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: theme toggles back to dark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: camera recording state + timer",
+      "ok": true,
+      "detail": "Stop & translate · 0:01"
+    },
+    {
+      "name": "desktop: recorded clip translates",
+      "ok": true,
+      "detail": "Hey, I'm confused. Can you help me?"
+    },
+    {
+      "name": "desktop: recorded clip preview tagged",
+      "ok": true,
+      "detail": "recorded-sign-142839.webm · 0.07 MB"
+    },
+    {
+      "name": "desktop: uploaded video translates",
+      "ok": true,
+      "detail": "I am hungry. Can you give me food, please?"
+    },
+    {
+      "name": "desktop: upload preview tag shows filename",
+      "ok": true,
+      "detail": "clip-2.mp4 · 0.38 MB"
+    },
+    {
+      "name": "[desktop] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate: clip 1 translates (High, Glance)",
+      "ok": true,
+      "detail": "Hey, I'm confused. Can you help me?"
+    },
+    {
+      "name": "escalate: High-confidence result hides the Gaze offer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate: compare card hidden before any re-check",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate: clip 4 translates (Low, Glance)",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "escalate: Low-confidence result shows the Gaze offer card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate: card title for Low",
+      "ok": true,
+      "detail": "Low confidence — try a closer re-check first"
+    },
+    {
+      "name": "escalate: re-check button label is exact",
+      "ok": true,
+      "detail": "Re-check with Gaze (higher detail · 2.4×)"
+    },
+    {
+      "name": "escalate: cost line shows 2.4x and the clip length",
+      "ok": true,
+      "detail": "Gaze · 2.4× cost · ≈ 0.080 credits ($0.020) for this 4.0 s clip"
+    },
+    {
+      "name": "escalate: model note states per-minute prices",
+      "ok": true,
+      "detail": "Balanced · 0.5 credits/min"
+    },
+    {
+      "name": "escalate-offer: Re-check with Gaze is the filled accent primary CTA",
+      "ok": true,
+      "detail": "{\"escalateClass\": \"btn btn--primary\", \"repeatClass\": \"btn btn--low-secondary\", \"escalateBg\": \"rgb(255, 214, 10)\", \"repeatBg\": \"rgba(0, 0, 0, 0)\", \"escalateWeight\": \"800\", \"repeatWeight\": \"700\", \"escalateH\": 60, \"repeatH\": 48, \"repeatVisible\": true, \"filledRedVisible\": 0}"
+    },
+    {
+      "name": "escalate-offer: Please repeat slowly is a quieter outline secondary",
+      "ok": true,
+      "detail": "{\"escalateClass\": \"btn btn--primary\", \"repeatClass\": \"btn btn--low-secondary\", \"escalateBg\": \"rgb(255, 214, 10)\", \"repeatBg\": \"rgba(0, 0, 0, 0)\", \"escalateWeight\": \"800\", \"repeatWeight\": \"700\", \"escalateH\": 60, \"repeatH\": 48, \"repeatVisible\": true, \"filledRedVisible\": 0}"
+    },
+    {
+      "name": "escalate-offer: no second filled red CTA competes in the Low state",
+      "ok": true,
+      "detail": "{\"escalateClass\": \"btn btn--primary\", \"repeatClass\": \"btn btn--low-secondary\", \"escalateBg\": \"rgb(255, 214, 10)\", \"repeatBg\": \"rgba(0, 0, 0, 0)\", \"escalateWeight\": \"800\", \"repeatWeight\": \"700\", \"escalateH\": 60, \"repeatH\": 48, \"repeatVisible\": true, \"filledRedVisible\": 0}"
+    },
+    {
+      "name": "escalate: DEMO Gaze re-check shows the compare card and hides the offer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate: compare header is present",
+      "ok": true,
+      "detail": "Same clip · two recognition models"
+    },
+    {
+      "name": "escalate: delta reports recovered words",
+      "ok": true,
+      "detail": "Gaze improved the score and recovered 2 words"
+    },
+    {
+      "name": "escalate: comparison is two columns on desktop",
+      "ok": true,
+      "detail": "{\"sameRow\": true, \"right\": true}"
+    },
+    {
+      "name": "escalate: Gaze column highlights the recovered words with .cmp__add",
+      "ok": true,
+      "detail": "My phone is dead. I need to charge it before I leave."
+    },
+    {
+      "name": "escalate: Glance column marks the replaced words with .cmp__del",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "escalate: Gaze badge shows High 98/100 (relative)",
+      "ok": true,
+      "detail": "High confidence · Score 98/100 (relative)"
+    },
+    {
+      "name": "escalate: Glance badge shows Low 46/100 (relative)",
+      "ok": true,
+      "detail": "Low confidence · Score 46/100 (relative)"
+    },
+    {
+      "name": "escalate: compare note explains the Gaze improvement",
+      "ok": true,
+      "detail": "Gaze improved the score and recovered 2 words."
+    },
+    {
+      "name": "escalate: both job ids are visible in the comparison",
+      "ok": true,
+      "detail": "Job demo_tr_b80dae1d20 | Job demo_gaze_ok5o4n5xlk0"
+    },
+    {
+      "name": "escalate: main caption updates to the Gaze result (High 98)",
+      "ok": true,
+      "detail": "My phone is dead. I need to charge it before I leave. | High confidence · Score 98/100 (relative)"
+    },
+    {
+      "name": "escalate: low callout hidden after Gaze improved the score",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate: timeline keeps the same number of turns (1 turn per capture)",
+      "ok": true,
+      "detail": "2 -> 2"
+    },
+    {
+      "name": "escalate: timeline turn carries the Re-checked · Gaze ×2.4 chip",
+      "ok": true,
+      "detail": "P\nPatient · ASL → English\n2:28 PM\nScore 98/100 (relative)\nRe-checked · Gaze ×2.4\ndemo_gaze_ok5o4n5xlk0\n\nMy phone is dead. I need to charge it before I leave."
+    },
+    {
+      "name": "escalate: timeline turn text is updated to the Gaze caption",
+      "ok": true,
+      "detail": "P\nPatient · ASL → English\n2:28 PM\nScore 98/100 (relative)\nRe-checked · Gaze ×2.4\ndemo_gaze_ok5o4n5xlk0\n\nMy phone is dead. I need to charge it before I leave."
+    },
+    {
+      "name": "escalate-compare: global live region sits outside every hidden card",
+      "ok": true,
+      "detail": "{\"text\": \"Gaze re-check finished \\u2014 improved the score and recovered 2 words. Score 98/100 (High).\", \"role\": \"status\", \"live\": \"polite\", \"atomic\": \"true\", \"hiddenAncestor\": false, \"insideCard\": false, \"srOnly\": true, \"w\": 1, \"h\": 1}"
+    },
+    {
+      "name": "escalate-compare: completion is announced in the live region",
+      "ok": true,
+      "detail": "Gaze re-check finished — improved the score and recovered 2 words. Score 98/100 (High)."
+    },
+    {
+      "name": "escalate-summary: re-checked turn carries the 'Double-checked with Gaze (×2.4)' badge",
+      "ok": true,
+      "detail": "'Double-checked with Gaze (×2.4)' first_turn_esc=0"
+    },
+    {
+      "name": "escalate-summary: both Glance and Gaze job ids are recorded on the turn",
+      "ok": true,
+      "detail": "[\"Glance job demo_tr_b80dae1d20\", \"Gaze job demo_gaze_ok5o4n5xlk0\"]"
+    },
+    {
+      "name": "escalate-summary: turn keeps the Gaze confidence badge",
+      "ok": true,
+      "detail": "y, I'm confused. Can you help me?\n\n2\nPatient (ASL → English)\n2:28 PM\nScore 98/100 (relative)\nDouble-checked with Gaze (×2.4)\nGlance job demo_tr_b80dae1d20\nGaze job demo_gaze_ok5o4n5xlk0\n\nMy phone is dead. I need to charge it before I leave."
+    },
+    {
+      "name": "escalate-summary: only the re-checked turn is marked double_checked in JSON",
+      "ok": true,
+      "detail": "[\"index\", \"speaker\", \"kind\", \"role_label\", \"time\", \"time_short\", \"text\", \"confidence\", \"confidence_level\", \"model\", \"job_id\"]"
+    },
+    {
+      "name": "escalate-summary: JSON export marks the turn double_checked with both job ids",
+      "ok": true,
+      "detail": "{\"job_id\": \"demo_gaze_ok5o4n5xlk0\", \"glance_job_id\": \"demo_tr_b80dae1d20\", \"gaze_job_id\": \"demo_gaze_ok5o4n5xlk0\", \"job_ids\": [\"demo_tr_b80dae1d20\", \"demo_gaze_ok5o4n5xlk0\"], \"double_checked\": true, \"gaze_recheck_badge\": \"Double-checked with Gaze (\\u00d72.4)\"}"
+    },
+    {
+      "name": "escalate-summary: JSON text export records the Gaze re-check + both job ids",
+      "ok": true,
+      "detail": " the patient has questions about side effects or next steps (Medication safety)  [standard]\n\nNOTES\n- No staff replies were signed in this visit.\n\nGenerated in this browser tab. Nothing is stored on a SignCounter server; this summary only exists until the tab is closed, unless you print or export it."
+    },
+    {
+      "name": "escalate-summary: exported JSON reports app version 2.7.1",
+      "ok": true,
+      "detail": "2.7.1"
+    },
+    {
+      "name": "escalate-summary: print CSS keeps the Gaze badge + job ids black-on-white",
+      "ok": true,
+      "detail": "{\"esc\": {\"display\": \"block\", \"color\": \"rgb(0, 0, 0)\", \"bg\": \"rgb(255, 255, 255)\", \"border\": \"rgb(102, 102, 102)\", \"w\": 157, \"h\": 13}, \"job\": {\"display\": \"block\", \"color\": \"rgb(0, 0, 0)\", \"bg\": \"rgb(255, 255, 255)\", \"border\": \"rgb(102, 102, 102)\", \"w\": 100, \"h\": 13}, \"dialog\": \"block\"}"
+    },
+    {
+      "name": "escalate-summary: Gaze re-check print PDF generated",
+      "ok": true,
+      "detail": "54593 bytes"
+    },
+    {
+      "name": "escalate-summary: Escape closes the summary dialog",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate summary: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 1440, \"innerW\": 1440, \"bodyW\": 1440}"
+    },
+    {
+      "name": "escalate summary: touch targets >= 44x44 (49 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "escalate compare: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 1440, \"innerW\": 1440, \"bodyW\": 1440}"
+    },
+    {
+      "name": "escalate compare: touch targets >= 44x44 (49 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[escalate] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-still-low: stubbed Medium Glance result",
+      "ok": true,
+      "detail": "Hey, I'm confused."
+    },
+    {
+      "name": "escalate-still-low: Medium badge shows 64/100 (relative)",
+      "ok": true,
+      "detail": "Medium confidence · Score 64/100 (relative)"
+    },
+    {
+      "name": "escalate-still-low: Medium offer title",
+      "ok": true,
+      "detail": "Want a closer read on this caption?"
+    },
+    {
+      "name": "escalate-still-low: still-Low callout title is promoted",
+      "ok": true,
+      "detail": "Still low confidence after Gaze — please repeat slowly"
+    },
+    {
+      "name": "escalate-still-low: still-Low body mentions the signing avatar",
+      "ok": true,
+      "detail": "Gaze recovered more words, but the score is still Low. The avatar is signing “Please repeat slowly.” for the patient."
+    },
+    {
+      "name": "escalate-still-low: compare card stays visible next to the still-Low callout",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-still-low: compare delta + More words, lower score note",
+      "ok": true,
+      "detail": "Re-check: 4 words recovered | More words, lower score: Sign-Speak's confidence is a relative score over segmen"
+    },
+    {
+      "name": "escalate-still-low: 4 new words highlighted in the Gaze column",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "escalate-still-low: Gaze badge Low 58/100 (relative)",
+      "ok": true,
+      "detail": "Low confidence · Score 58/100 (relative)"
+    },
+    {
+      "name": "escalate-still-low: main caption shows the Gaze sentence with Low badge",
+      "ok": true,
+      "detail": "Hey, I'm confused. Can you help me? | Low confidence · Score 58/100 (relative)"
+    },
+    {
+      "name": "escalate-still-low: 'Also sign it for the patient' toggle is switched ON automatically",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-still-low: signed “Please repeat slowly.” avatar plays automatically",
+      "ok": true,
+      "detail": "repeatSign hidden=False busy=True"
+    },
+    {
+      "name": "escalate-still-low: repeat avatar is the simulated signing figure",
+      "ok": true,
+      "detail": "Simulated avatar · DEMO PREVIEW"
+    },
+    {
+      "name": "escalate-still-low: /api/generate called exactly once for the signed repeat",
+      "ok": true,
+      "detail": "['http://127.0.0.1:35235/api/generate']"
+    },
+    {
+      "name": "escalate-still-low: no extra prompt turn is added by the automatic avatar",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "escalate-still-low: timeline turn shows Low 58 and the Re-checked chip",
+      "ok": true,
+      "detail": "P\nPatient · ASL → English\n2:28 PM\nScore 58/100 (relative)\nRe-checked · Gaze ×2.4\ndemo_gaze_s42euerx0i0\n\nHey, I'm confused. Can you help me?"
+    },
+    {
+      "name": "escalate-still-low: still-low state is announced in the global live region",
+      "ok": true,
+      "detail": "{\"text\": \"Gaze re-check finished: 4 words recovered \\u00b7 Score 58/100 (Low). Still low confidence after Gaze \\u2014 please repeat slowly. The signing avatar is asking the patient to repeat slowly.\", \"hiddenAncestor\": false, \"insideCard\": false}"
+    },
+    {
+      "name": "escalate-still-low: after Gaze is still Low, Please repeat slowly becomes the only filled red CTA",
+      "ok": true,
+      "detail": "{\"cardHidden\": true, \"repeatClass\": \"btn btn--warn\", \"repeatBg\": \"rgb(143, 29, 23)\", \"repeatWeight\": \"800\", \"repeatH\": 56, \"filledRedVisible\": 1}"
+    },
+    {
+      "name": "escalate still-low: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 1440, \"innerW\": 1440, \"bodyW\": 1440}"
+    },
+    {
+      "name": "escalate still-low: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[escalate-still-low] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-still-low] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-still-low] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-still-low] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-error: clip 4 translates (Low, Glance)",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "escalate-error: failure is reported inside the offer card",
+      "ok": true,
+      "detail": "Gaze re-check failed: Sign-Speak is temporarily unavailable. Please try again in a moment. The first caption is still shown."
+    },
+    {
+      "name": "escalate-error: status keeps the first caption and has no double period",
+      "ok": true,
+      "detail": "Gaze re-check failed: Sign-Speak is temporarily unavailable. Please try again in a moment. The first caption is still shown."
+    },
+    {
+      "name": "escalate-error: first caption is unchanged",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "escalate-error: first badge stays Low 46/100",
+      "ok": true,
+      "detail": "Low confidence · Score 46/100 (relative)"
+    },
+    {
+      "name": "escalate-error: compare card stays hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-error: button offers a retry",
+      "ok": true,
+      "detail": "Try Gaze re-check again"
+    },
+    {
+      "name": "escalate-error: focus returns to the retry button",
+      "ok": true,
+      "detail": "escalateBtn"
+    },
+    {
+      "name": "escalate-error: the retry offer keeps the filled primary CTA",
+      "ok": true,
+      "detail": "btn btn--primary"
+    },
+    {
+      "name": "escalate-error: Please repeat slowly stays a secondary outline button beside the retry offer",
+      "ok": true,
+      "detail": "btn btn--low-secondary"
+    },
+    {
+      "name": "escalate-error: stage error note + busy spinner stay hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-error: clip buttons are re-enabled for a new capture",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-error: timeline still has one patient turn",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "escalate-error: no uncaught page errors during the failed re-check",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-new-visit: clip 4 translates (Low, Glance)",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "escalate-new-visit: Gaze re-check is in flight (busy, controls disabled)",
+      "ok": true,
+      "detail": "pending=1 busy_hidden=False"
+    },
+    {
+      "name": "escalate-new-visit: New visit during the re-check re-enables the capture controls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-new-visit: late Gaze response is ignored after New visit",
+      "ok": true,
+      "detail": "Your caption will appear here in large text."
+    },
+    {
+      "name": "escalate-new-visit: a new capture works after the cancelled re-check",
+      "ok": true,
+      "detail": "Hey, I'm confused. Can you help me?"
+    },
+    {
+      "name": "escalate-new-visit: no uncaught page errors after the cancelled re-check",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-new-visit] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-new-visit] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-new-visit] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-new-visit] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-stale-offer: clip 4 translates (Low, Glance)",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "escalate-stale-offer: clip 4 shows the Gaze offer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-stale-offer: failed new capture shows the stage error",
+      "ok": true,
+      "detail": "Sign-Speak is temporarily unavailable. Please try again in a moment."
+    },
+    {
+      "name": "escalate-stale-offer: previous caption is still shown",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "escalate-stale-offer: previous capture's Gaze offer is hidden after the failed capture",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-stale-offer: capture controls are re-enabled after the failure",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-stale-offer: a successful capture re-binds the offer to the new result",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "escalate-stale-offer: no uncaught page errors during the failed capture",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-mobile: tap clip 4 translates (Low, Glance)",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "escalate-mobile: Low shows the Gaze offer card on a phone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-mobile: re-check button label is exact",
+      "ok": true,
+      "detail": "Re-check with Gaze (higher detail · 2.4×)"
+    },
+    {
+      "name": "escalate-mobile: Re-check is the filled primary CTA and repeat is a secondary outline on a phone",
+      "ok": true,
+      "detail": "{\"e\": \"btn btn--primary\", \"r\": \"btn btn--low-secondary\"}"
+    },
+    {
+      "name": "escalate-mobile: the primary Gaze button wraps inside the offer card without clipping its label",
+      "ok": true,
+      "detail": "{\"right\": 325, \"cardRight\": 340, \"labelRight\": 310, \"bw\": 260, \"bh\": 60, \"scrollW\": 258, \"clientW\": 258}"
+    },
+    {
+      "name": "mobile escalate offer: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 390, \"innerW\": 390, \"bodyW\": 390}"
+    },
+    {
+      "name": "mobile escalate offer: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "escalate-mobile: Gaze re-check shows the comparison card and hides the offer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-mobile: comparison stacks in one column",
+      "ok": true,
+      "detail": "{\"stacked\": true, \"sameLeft\": true, \"aW\": 256, \"bW\": 256}"
+    },
+    {
+      "name": "escalate-mobile: delta reports recovered words",
+      "ok": true,
+      "detail": "Gaze improved the score and recovered 2 words"
+    },
+    {
+      "name": "escalate-mobile: Gaze badge shows High 98/100 (relative)",
+      "ok": true,
+      "detail": "High confidence · Score 98/100 (relative)"
+    },
+    {
+      "name": "escalate-mobile: main caption updates to the Gaze result (High 98)",
+      "ok": true,
+      "detail": "My phone is dead. I need to charge it before I leave."
+    },
+    {
+      "name": "escalate-mobile: completion is announced in the global live region on a phone",
+      "ok": true,
+      "detail": "Gaze re-check finished — improved the score and recovered 2 words. Score 98/100 (High)."
+    },
+    {
+      "name": "mobile escalate compare: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 390, \"innerW\": 390, \"bodyW\": 390}"
+    },
+    {
+      "name": "mobile escalate compare: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[escalate-mobile] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-mobile] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-mobile] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-mobile] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-tablet: tap clip 4 translates (Low, Glance)",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "escalate-tablet: Low shows the Gaze offer card on tablet portrait",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-tablet: re-check button label is exact",
+      "ok": true,
+      "detail": "Re-check with Gaze (higher detail · 2.4×)"
+    },
+    {
+      "name": "escalate-tablet: Re-check is the filled primary CTA and repeat is a secondary outline",
+      "ok": true,
+      "detail": "{\"eClass\": \"btn btn--primary\", \"rClass\": \"btn btn--low-secondary\", \"eBg\": \"rgb(255, 214, 10)\", \"rBg\": \"rgba(0, 0, 0, 0)\", \"eH\": 60, \"rH\": 48, \"eW\": 424, \"rW\": 210}"
+    },
+    {
+      "name": "escalate-tablet: the primary Gaze button fits inside the offer card",
+      "ok": true,
+      "detail": "{\"right\": 559, \"cardRight\": 772, \"labelRight\": 536, \"scrollW\": 422, \"clientW\": 422}"
+    },
+    {
+      "name": "tablet escalate offer: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 834, \"innerW\": 834, \"bodyW\": 834}"
+    },
+    {
+      "name": "tablet escalate offer: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "escalate-tablet: Gaze re-check shows the comparison card and hides the offer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-tablet: comparison is two columns at 834px",
+      "ok": true,
+      "detail": "{\"sameRow\": true, \"right\": true, \"aW\": 332, \"bW\": 332}"
+    },
+    {
+      "name": "escalate-tablet: delta reports recovered words",
+      "ok": true,
+      "detail": "Gaze improved the score and recovered 2 words"
+    },
+    {
+      "name": "escalate-tablet: Gaze badge shows High 98/100 (relative)",
+      "ok": true,
+      "detail": "High confidence · Score 98/100 (relative)"
+    },
+    {
+      "name": "escalate-tablet: both job ids are visible in the comparison",
+      "ok": true,
+      "detail": "Job demo_tr_77e9c0d70f | Job demo_gaze_qimd5a1tbo0"
+    },
+    {
+      "name": "escalate-tablet: main caption updates to the Gaze result (High 98)",
+      "ok": true,
+      "detail": "My phone is dead. I need to charge it before I leave."
+    },
+    {
+      "name": "escalate-tablet: completion is announced in the global live region",
+      "ok": true,
+      "detail": "{'text': 'Gaze re-check finished — improved the score and recovered 2 words. Score 98/100 (High).', 'hiddenAncestor': False}"
+    },
+    {
+      "name": "tablet escalate compare: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 834, \"innerW\": 834, \"bodyW\": 834}"
+    },
+    {
+      "name": "tablet escalate compare: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "escalate-tablet: summary on tablet shows the Gaze badge + both job ids",
+      "ok": true,
+      "detail": "Double-checked with Gaze (×2.4) | ['Glance job demo_tr_77e9c0d70f', 'Gaze job demo_gaze_qimd5a1tbo0']"
+    },
+    {
+      "name": "escalate-tablet: summary dialog fits the tablet viewport without horizontal scroll",
+      "ok": true,
+      "detail": "{\"w\": 784, \"vw\": 834, \"cardScrollW\": 782, \"cardClientW\": 782}"
+    },
+    {
+      "name": "[escalate-tablet] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-tablet] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-tablet] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-tablet] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-tablet-still-low: stubbed Medium Glance result",
+      "ok": true,
+      "detail": "Hey, I'm confused."
+    },
+    {
+      "name": "escalate-tablet-still-low: Medium offer title",
+      "ok": true,
+      "detail": "Want a closer read on this caption?"
+    },
+    {
+      "name": "escalate-tablet-still-low: still-Low callout title is promoted",
+      "ok": true,
+      "detail": "Still low confidence after Gaze — please repeat slowly"
+    },
+    {
+      "name": "escalate-tablet-still-low: 'Also sign it for the patient' toggle auto-ON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escalate-tablet-still-low: signed “Please repeat slowly.” avatar plays automatically",
+      "ok": true,
+      "detail": "repeatSign hidden=False busy=True"
+    },
+    {
+      "name": "escalate-tablet-still-low: still-low is announced in the global live region",
+      "ok": true,
+      "detail": "{'text': 'Gaze re-check finished: 4 words recovered · Score 58/100 (Low). Still low confidence after Gaze — please repeat slowly. The signing avatar is asking the patient to repeat slowly.', 'hiddenAncestor': False}"
+    },
+    {
+      "name": "escalate-tablet-still-low: Please repeat slowly is the single filled red CTA",
+      "ok": true,
+      "detail": "{\"cardHidden\": true, \"rClass\": \"btn btn--warn\", \"rBg\": \"rgb(143, 29, 23)\", \"rH\": 56}"
+    },
+    {
+      "name": "tablet escalate still-low: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 834, \"innerW\": 834, \"bodyW\": 834}"
+    },
+    {
+      "name": "tablet escalate still-low: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[escalate-tablet-still-low] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-tablet-still-low] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-tablet-still-low] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[escalate-tablet-still-low] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "live-copy: stubbed live config turns the mode badge live",
+      "ok": true,
+      "detail": "LIVE · SIGN-SPEAK"
+    },
+    {
+      "name": "live-copy: first-translation busy shows the live wait range",
+      "ok": true,
+      "detail": "Usually 15–25 s in our live tests for a short clip. The caption appears here and stays until you ask again."
+    },
+    {
+      "name": "live-copy: busy state shows only the measured wait range",
+      "ok": true,
+      "detail": "Usually 15–25 s in our live tests for a short clip. The caption appears here and stays until you ask again. | Uploading clip → reading signs → writing caption"
+    },
+    {
+      "name": "live-copy: Gaze offer states the one-tap-once rule and the live wait range",
+      "ok": true,
+      "detail": "One tap, once per capture · about 15–25 s in our live tests — your first caption stays on screen."
+    },
+    {
+      "name": "live-copy: Gaze offer shows only the measured wait range",
+      "ok": true,
+      "detail": "One tap, once per capture · about 15–25 s in our live tests — your first caption stays on screen."
+    },
+    {
+      "name": "live-copy: Gaze busy status carries the live wait range",
+      "ok": true,
+      "detail": "Re-checking with Gaze… about 15–25 s in our live tests. Your first caption stays on screen."
+    },
+    {
+      "name": "live-copy: Gaze busy box shows the separate ETA line",
+      "ok": true,
+      "detail": "Usually about 15–25 s in our live tests."
+    },
+    {
+      "name": "live-copy: Gaze re-check completes on the stubbed live config",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "model-note: after a Gaze re-check the note explains the selector",
+      "ok": true,
+      "detail": "This caption used Gaze · the next capture starts on Glance"
+    },
+    {
+      "name": "model-note: New visit restores the default model note",
+      "ok": true,
+      "detail": "Balanced · 0.5 credits/min"
+    },
+    {
+      "name": "wording: staff panel says 'signing avatar'",
+      "ok": true,
+      "detail": "English → signing avatar reply with patient caption"
+    },
+    {
+      "name": "demo-copy: Gaze offer says DEMO PREVIEW simulates the re-check (no live seconds)",
+      "ok": true,
+      "detail": "One tap, once per capture · DEMO PREVIEW simulates the re-check on this device — your first caption stays on screen."
+    },
+    {
+      "name": "demo-copy: Gaze offer keeps the one-tap-once rule",
+      "ok": true,
+      "detail": "One tap, once per capture · DEMO PREVIEW simulates the re-check on this device — your first caption stays on screen."
+    },
+    {
+      "name": "offline: banner is hidden while online",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "offline: banner appears when the browser goes offline",
+      "ok": true,
+      "detail": "You're offline — SignCounter can't reach the server right now. This visit stays in this browser tab. Captions resume when the connection returns."
+    },
+    {
+      "name": "offline: banner is role=alert and explains the visit stays in this tab",
+      "ok": true,
+      "detail": "You're offline — SignCounter can't reach the server right now. This visit stays in this browser tab. Captions resume when the connection returns."
+    },
+    {
+      "name": "offline: mode badge switches to OFFLINE",
+      "ok": true,
+      "detail": "OFFLINE"
+    },
+    {
+      "name": "retry: a failed request shows the error note + one-tap Try again",
+      "ok": true,
+      "detail": "Could not reach the SignCounter server. Check your connection and try again."
+    },
+    {
+      "name": "retry: error note explains the server is unreachable",
+      "ok": true,
+      "detail": "Could not reach the SignCounter server. Check your connection and try again."
+    },
+    {
+      "name": "offline: banner clears when the connection returns",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "offline: mode badge returns to DEMO PREVIEW",
+      "ok": true,
+      "detail": "DEMO PREVIEW"
+    },
+    {
+      "name": "offline: a Back online toast confirms recovery",
+      "ok": true,
+      "detail": "Back online — SignCounter can reach the server again."
+    },
+    {
+      "name": "retry: Try again re-runs the same capture and shows the caption",
+      "ok": true,
+      "detail": "Hey, I'm confused. Can you help me?"
+    },
+    {
+      "name": "retry: error note and Try again hide after success",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "retry: the retried capture is logged once in the timeline",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "retry: an HTTP 500 capture offers Try again and keeps the previous caption",
+      "ok": true,
+      "detail": "Sign-Speak is temporarily unavailable. Please try again in a moment."
+    },
+    {
+      "name": "retry: Try again succeeds after the server recovers",
+      "ok": true,
+      "detail": "I am hungry. Can you give me food, please?"
+    },
+    {
+      "name": "resilience: no uncaught page errors during offline / retry flows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "leave-guard: an empty visit reloads without a beforeunload prompt",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "leave-guard: clip 1 translates before the guard test",
+      "ok": true,
+      "detail": "Hey, I'm confused. Can you help me?"
+    },
+    {
+      "name": "leave-guard: reloading with a turn in this tab raises the beforeunload guard",
+      "ok": true,
+      "detail": "['beforeunload']"
+    },
+    {
+      "name": "mobile resilience: offline banner shows on a phone",
+      "ok": true,
+      "detail": "You're offline — SignCounter can't reach the server right now. This visit stays in this browser tab. Captions resume when the connection returns."
+    },
+    {
+      "name": "mobile resilience offline banner: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 390, \"innerW\": 390, \"bodyW\": 390}"
+    },
+    {
+      "name": "mobile resilience: failed capture shows the error note with Try again on a phone",
+      "ok": true,
+      "detail": "Could not reach the SignCounter server. Check your connection and try again."
+    },
+    {
+      "name": "mobile resilience error retry: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 390, \"innerW\": 390, \"bodyW\": 390}"
+    },
+    {
+      "name": "mobile resilience offline retry: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile resilience: one-tap Try again succeeds after the connection returns",
+      "ok": true,
+      "detail": "Hey, I'm confused. Can you help me?"
+    },
+    {
+      "name": "phone-offer: Record sign / Show in ASL stay one line at >= 56px tall",
+      "ok": true,
+      "detail": "[{\"id\": \"recordBtn\", \"lines\": 1, \"w\": 320, \"h\": 56}, {\"id\": \"signBtn\", \"lines\": 1, \"w\": 320, \"h\": 56}]"
+    },
+    {
+      "name": "phone-offer: Low-confidence capture shows the Gaze offer card",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "phone-offer: CTA label is the exact copy",
+      "ok": true,
+      "detail": "Re-check with Gaze (higher detail · 2.4×)"
+    },
+    {
+      "name": "phone-offer: CTA wraps to at most 2 lines",
+      "ok": true,
+      "detail": "{\"lines\": 2, \"text\": \"Re-check with Gaze (higher detail \\u00b7 2.4\\u00d7)\", \"btnW\": 260, \"btnH\": 60, \"btnLeft\": 65, \"btnRight\": 325, \"cardLeft\": 50, \"cardRight\": 340, \"cardW\": 290, \"cardH\": 321, \"statusGap\": 14, \"fontSize\": 16, \"minHeight\": \"56px\", \"textWrap\": \"balance\", \"whiteSpace\": \"normal\", \"iconDisplay\": \"none\", \"scrollW\": 258, \"clientW\": 258, \"labelRight\": 310}"
+    },
+    {
+      "name": "phone-offer: CTA spans the offer card width inside its padding",
+      "ok": true,
+      "detail": "{\"lines\": 2, \"text\": \"Re-check with Gaze (higher detail \\u00b7 2.4\\u00d7)\", \"btnW\": 260, \"btnH\": 60, \"btnLeft\": 65, \"btnRight\": 325, \"cardLeft\": 50, \"cardRight\": 340, \"cardW\": 290, \"cardH\": 321, \"statusGap\": 14, \"fontSize\": 16, \"minHeight\": \"56px\", \"textWrap\": \"balance\", \"whiteSpace\": \"normal\", \"iconDisplay\": \"none\", \"scrollW\": 258, \"clientW\": 258, \"labelRight\": 310}"
+    },
+    {
+      "name": "phone-offer: CTA is compact (<= 68px tall) and has a >= 56px touch target",
+      "ok": true,
+      "detail": "{\"lines\": 2, \"text\": \"Re-check with Gaze (higher detail \\u00b7 2.4\\u00d7)\", \"btnW\": 260, \"btnH\": 60, \"btnLeft\": 65, \"btnRight\": 325, \"cardLeft\": 50, \"cardRight\": 340, \"cardW\": 290, \"cardH\": 321, \"statusGap\": 14, \"fontSize\": 16, \"minHeight\": \"56px\", \"textWrap\": \"balance\", \"whiteSpace\": \"normal\", \"iconDisplay\": \"none\", \"scrollW\": 258, \"clientW\": 258, \"labelRight\": 310}"
+    },
+    {
+      "name": "phone-offer: CTA keeps a readable 16px label with balanced wrapping",
+      "ok": true,
+      "detail": "{\"lines\": 2, \"text\": \"Re-check with Gaze (higher detail \\u00b7 2.4\\u00d7)\", \"btnW\": 260, \"btnH\": 60, \"btnLeft\": 65, \"btnRight\": 325, \"cardLeft\": 50, \"cardRight\": 340, \"cardW\": 290, \"cardH\": 321, \"statusGap\": 14, \"fontSize\": 16, \"minHeight\": \"56px\", \"textWrap\": \"balance\", \"whiteSpace\": \"normal\", \"iconDisplay\": \"none\", \"scrollW\": 258, \"clientW\": 258, \"labelRight\": 310}"
+    },
+    {
+      "name": "phone-offer: CTA label is not clipped (scrollW <= clientW)",
+      "ok": true,
+      "detail": "{\"lines\": 2, \"text\": \"Re-check with Gaze (higher detail \\u00b7 2.4\\u00d7)\", \"btnW\": 260, \"btnH\": 60, \"btnLeft\": 65, \"btnRight\": 325, \"cardLeft\": 50, \"cardRight\": 340, \"cardW\": 290, \"cardH\": 321, \"statusGap\": 14, \"fontSize\": 16, \"minHeight\": \"56px\", \"textWrap\": \"balance\", \"whiteSpace\": \"normal\", \"iconDisplay\": \"none\", \"scrollW\": 258, \"clientW\": 258, \"labelRight\": 310}"
+    },
+    {
+      "name": "phone-offer: decorative icon is hidden on a phone so the CTA gets the full card width",
+      "ok": true,
+      "detail": "{\"lines\": 2, \"text\": \"Re-check with Gaze (higher detail \\u00b7 2.4\\u00d7)\", \"btnW\": 260, \"btnH\": 60, \"btnLeft\": 65, \"btnRight\": 325, \"cardLeft\": 50, \"cardRight\": 340, \"cardW\": 290, \"cardH\": 321, \"statusGap\": 14, \"fontSize\": 16, \"minHeight\": \"56px\", \"textWrap\": \"balance\", \"whiteSpace\": \"normal\", \"iconDisplay\": \"none\", \"scrollW\": 258, \"clientW\": 258, \"labelRight\": 310}"
+    },
+    {
+      "name": "phone-offer: status note clears the CTA by >= 12px",
+      "ok": true,
+      "detail": "{\"lines\": 2, \"text\": \"Re-check with Gaze (higher detail \\u00b7 2.4\\u00d7)\", \"btnW\": 260, \"btnH\": 60, \"btnLeft\": 65, \"btnRight\": 325, \"cardLeft\": 50, \"cardRight\": 340, \"cardW\": 290, \"cardH\": 321, \"statusGap\": 14, \"fontSize\": 16, \"minHeight\": \"56px\", \"textWrap\": \"balance\", \"whiteSpace\": \"normal\", \"iconDisplay\": \"none\", \"scrollW\": 258, \"clientW\": 258, \"labelRight\": 310}"
+    },
+    {
+      "name": "phone-offer: offer card stays <= 340px tall",
+      "ok": true,
+      "detail": "{\"lines\": 2, \"text\": \"Re-check with Gaze (higher detail \\u00b7 2.4\\u00d7)\", \"btnW\": 260, \"btnH\": 60, \"btnLeft\": 65, \"btnRight\": 325, \"cardLeft\": 50, \"cardRight\": 340, \"cardW\": 290, \"cardH\": 321, \"statusGap\": 14, \"fontSize\": 16, \"minHeight\": \"56px\", \"textWrap\": \"balance\", \"whiteSpace\": \"normal\", \"iconDisplay\": \"none\", \"scrollW\": 258, \"clientW\": 258, \"labelRight\": 310}"
+    },
+    {
+      "name": "phone-offer escalate offer: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 390, \"innerW\": 390, \"bodyW\": 390}"
+    },
+    {
+      "name": "phone-offer escalate offer: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "phone-offer: capture 25 scrolls the offer headline cleanly below the sticky counter mirror bar",
+      "ok": true,
+      "detail": "{\"titleTop\": 339, \"titleBottom\": 383, \"mirrorTop\": 173, \"mirrorBottom\": 310, \"cardTop\": 326, \"cardBottom\": 647, \"btnBottom\": 545, \"vh\": 844}"
+    },
+    {
+      "name": "phone-offer: the full-width CTA starts the one-tap Gaze re-check",
+      "ok": true,
+      "detail": "Gaze improved the score and recovered 2 words"
+    },
+    {
+      "name": "[phone-offer] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[phone-offer] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[phone-offer] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[phone-offer] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "small-phone-offer: Low-confidence capture shows the Gaze offer card",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "small-phone-offer: offer CTA stays at most 2 lines and inside the card",
+      "ok": true,
+      "detail": "{\"lines\": 2, \"text\": \"Re-check with Gaze (higher detail \\u00b7 2.4\\u00d7)\", \"btnW\": 230, \"btnH\": 60, \"btnLeft\": 65, \"btnRight\": 295, \"cardLeft\": 50, \"cardRight\": 310, \"cardW\": 260, \"cardH\": 321, \"statusGap\": 14, \"fontSize\": 16, \"minHeight\": \"56px\", \"textWrap\": \"balance\", \"whiteSpace\": \"normal\", \"iconDisplay\": \"none\", \"scrollW\": 228, \"clientW\": 228, \"labelRight\": 280}"
+    },
+    {
+      "name": "small-phone-offer escalate offer: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 360, \"innerW\": 360, \"bodyW\": 360}"
+    },
+    {
+      "name": "small-phone-offer escalate offer: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[small-phone-offer] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[small-phone-offer] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[small-phone-offer] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[small-phone-offer] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "asl-first: fresh page starts with the low callout hidden and the switch pre-checked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "asl-first: clip 4 translates (first Low, Glance)",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "asl-first: first Low opens the callout with the signed-repeat switch ON by default",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "asl-first: switch hint says the signed repeat is on by default",
+      "ok": true,
+      "detail": "On by default — DEMO PREVIEW shows a simulated signing avatar reply"
+    },
+    {
+      "name": "asl-first: switch ON alone makes zero /api/generate calls and shows no avatar",
+      "ok": true,
+      "detail": "generate_calls=0 repeatSignHidden=True"
+    },
+    {
+      "name": "asl-first: staff can switch the signed repeat off",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "asl-first: switch off keeps the repeat request text-only (0 avatar calls)",
+      "ok": true,
+      "detail": "generate_calls=0 repeatSignHidden=True"
+    },
+    {
+      "name": "asl-first: New visit restores the switch to the ON default",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "asl-first: clip 4 again → next first Low",
+      "ok": true,
+      "detail": "My phone is dead. I need to ... my phone before I leave."
+    },
+    {
+      "name": "asl-first: the next first Low is ON by default again",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "asl-first: one tap on Please repeat slowly with the default ON requests the avatar once",
+      "ok": true,
+      "detail": "generate_calls=1"
+    },
+    {
+      "name": "[asl-first] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[asl-first] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[asl-first] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[asl-first] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "focus: keyboard clip translation returns focus to the same clip",
+      "ok": true,
+      "detail": "{\"tag\": \"BUTTON\", \"id\": \"\", \"cls\": \"clip\", \"phrase\": \"\", \"clip\": \"clip-3\"}"
+    },
+    {
+      "name": "focus: typed reply returns focus to the composer",
+      "ok": true,
+      "detail": "{\"tag\": \"TEXTAREA\", \"id\": \"staffInput\", \"cls\": \"composer__input\", \"phrase\": \"\", \"clip\": \"\"}"
+    },
+    {
+      "name": "focus: quick phrase returns focus to the same phrase",
+      "ok": true,
+      "detail": "{\"tag\": \"BUTTON\", \"id\": \"\", \"cls\": \"phrase\", \"phrase\": \"take-with-food\", \"clip\": \"\"}"
+    },
+    {
+      "name": "caption fit: a short reply keeps full display size and no fit step",
+      "ok": true,
+      "detail": "{\"fit\": null, \"fs\": 41, \"h\": 93, \"w\": 598, \"lines\": 2}"
+    },
+    {
+      "name": "caption fit: long reply steps down to the long size",
+      "ok": true,
+      "detail": "{\"fit\": \"long\", \"fs\": 30, \"h\": 142, \"w\": 598, \"lines\": 4}"
+    },
+    {
+      "name": "long reply desktop: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 1440, \"innerW\": 1440, \"bodyW\": 1440}"
+    },
+    {
+      "name": "caption fit: extra-long reply steps down to the compact size",
+      "ok": true,
+      "detail": "{\"fit\": \"xlong\", \"fs\": 24, \"h\": 234, \"w\": 598, \"lines\": 8}"
+    },
+    {
+      "name": "extra-long reply desktop: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 1440, \"innerW\": 1440, \"bodyW\": 1440}"
+    },
+    {
+      "name": "caption fit: a later short reply returns to the full size",
+      "ok": true,
+      "detail": "{\"fit\": null, \"fs\": 41, \"h\": 93, \"w\": 598, \"lines\": 2}"
+    },
+    {
+      "name": "focus: keyboard upload returns focus to the upload button",
+      "ok": true,
+      "detail": "{\"tag\": \"BUTTON\", \"id\": \"uploadBtn\", \"cls\": \"btn btn--surface\", \"phrase\": \"\", \"clip\": \"\"} uploaded=True"
+    },
+    {
+      "name": "focus: keyboard record returns focus to the record button",
+      "ok": true,
+      "detail": "{\"tag\": \"BUTTON\", \"id\": \"recordBtn\", \"cls\": \"btn btn--primary\", \"phrase\": \"\", \"clip\": \"\"} recording=True recorded=True"
+    },
+    {
+      "name": "[focus-fit] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[focus-fit] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[focus-fit] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[focus-fit] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile caption fit: long reply steps down and stays a compact card",
+      "ok": true,
+      "detail": "{\"fit\": \"long\", \"fs\": 22, \"h\": 182, \"w\": 290, \"lines\": 7}"
+    },
+    {
+      "name": "mobile caption fit: extra-long reply stays readable and compact",
+      "ok": true,
+      "detail": "{\"fit\": \"xlong\", \"fs\": 18, \"h\": 307, \"w\": 290, \"lines\": 14}"
+    },
+    {
+      "name": "mobile mirror bar: long reply is clamped to two lines while the caption keeps the full text",
+      "ok": true,
+      "detail": "{\"barH\": 137, \"capH\": 41, \"cardH\": 307, \"clamp\": \"2\", \"clipped\": true, \"sameText\": true, \"fullLen\": 425}"
+    },
+    {
+      "name": "long caption mobile: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 390, \"innerW\": 390, \"bodyW\": 390}"
+    },
+    {
+      "name": "long caption mobile: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[focus-fit-mobile] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[focus-fit-mobile] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[focus-fit-mobile] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[focus-fit-mobile] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tablet portrait home: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 834, \"innerW\": 834, \"bodyW\": 834}"
+    },
+    {
+      "name": "tablet portrait: panels stack in one column",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tablet portrait: sticky mirror bar is visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tablet portrait: clip translates",
+      "ok": true,
+      "detail": "Hey, I'm confused. Can you help me?"
+    },
+    {
+      "name": "tablet portrait: tap quick phrase -> avatar reply",
+      "ok": true,
+      "detail": "Take one tablet with food, twice a day."
+    },
+    {
+      "name": "tablet portrait: mirror bar shows the staff reply caption",
+      "ok": true,
+      "detail": "STAFF REPLY · SHOWN TO THE PATIENT | Take one tablet with food, twice a day."
+    },
+    {
+      "name": "tablet portrait: second phrase",
+      "ok": true,
+      "detail": "Do you have any allergies to medicine?"
+    },
+    {
+      "name": "tablet portrait: mirror bar follows the latest staff reply",
+      "ok": true,
+      "detail": "Do you have any allergies to medicine?"
+    },
+    {
+      "name": "tablet portrait: mirror bar stays pinned while scrolled to the staff panel",
+      "ok": true,
+      "detail": "{\"top\": 65, \"topbarBottom\": 65, \"scrollY\": 1635}"
+    },
+    {
+      "name": "tablet portrait: mirror jump button scrolls back to the patient panel",
+      "ok": true,
+      "detail": "31"
+    },
+    {
+      "name": "tablet portrait: mirror jump button scrolls to the staff panel",
+      "ok": true,
+      "detail": "294"
+    },
+    {
+      "name": "tablet portrait flow: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 834, \"innerW\": 834, \"bodyW\": 834}"
+    },
+    {
+      "name": "tablet portrait: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[tablet-portrait] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[tablet-portrait] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[tablet-portrait] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[tablet-portrait] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tablet landscape: two-column layout",
+      "ok": true,
+      "detail": "{\"sameRow\": true, \"right\": true, \"patientH\": 980, \"staffH\": 980}"
+    },
+    {
+      "name": "tablet landscape: clip translates",
+      "ok": true,
+      "detail": "How are you?"
+    },
+    {
+      "name": "tablet landscape: staff reply",
+      "ok": true,
+      "detail": "Your next appointment is Monday at 10 AM."
+    },
+    {
+      "name": "tablet landscape flow: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 1194, \"innerW\": 1194, \"bodyW\": 1194}"
+    },
+    {
+      "name": "[tablet-landscape] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[tablet-landscape] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[tablet-landscape] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[tablet-landscape] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile home: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 390, \"innerW\": 390, \"bodyW\": 390}"
+    },
+    {
+      "name": "mobile home: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile: tap clip 2 translates",
+      "ok": true,
+      "detail": "I am hungry. Can you give me food, please?"
+    },
+    {
+      "name": "mobile: caption readable size (>= 27px)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: tap quick phrase -> avatar reply",
+      "ok": true,
+      "detail": "Take one tablet with food, twice a day."
+    },
+    {
+      "name": "mobile: sticky mirror bar shows the latest staff reply",
+      "ok": true,
+      "detail": "STAFF REPLY · SHOWN TO THE PATIENT | Take one tablet with food, twice a day."
+    },
+    {
+      "name": "mobile flow: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollW\": 390, \"innerW\": 390, \"bodyW\": 390}"
+    },
+    {
+      "name": "mobile flow: touch targets >= 44x44 (43 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile: summary dialog fits viewport without horizontal scroll",
+      "ok": true,
+      "detail": "{\"w\": 374, \"h\": 828, \"vw\": 390, \"vh\": 844, \"cardScrollW\": 372, \"cardClientW\": 372}"
+    },
+    {
+      "name": "mobile: summary has timeline + checklist items",
+      "ok": true,
+      "detail": "timeline=2 checklist=3"
+    },
+    {
+      "name": "mobile: summary footer sits below the scrolling body (no overlay)",
+      "ok": true,
+      "detail": "{\"footerPosition\": \"static\", \"head\": {\"top\": 9, \"bottom\": 104, \"h\": 95, \"w\": 372}, \"body\": {\"top\": 104, \"bottom\": 713, \"h\": 609, \"w\": 372}, \"foot\": {\"top\": 713, \"bottom\": 835, \"h\": 122, \"w\": 372}}"
+    },
+    {
+      "name": "mobile: summary footer is compact (<= 150px)",
+      "ok": true,
+      "detail": "122"
+    },
+    {
+      "name": "mobile: summary action buttons fit one row at >= 44px tall",
+      "ok": true,
+      "detail": "{\"actionRows\": 1, \"actionBtnHeights\": [44, 44, 44], \"actionsW\": 340, \"actionsScrollW\": 340}"
+    },
+    {
+      "name": "mobile: summary body is the scroll container with >= 24px bottom cushion",
+      "ok": true,
+      "detail": "{\"bodyOverflowY\": \"auto\", \"bodyPadBottom\": 28, \"bodyClientH\": 609, \"bodyScrollH\": 743}"
+    },
+    {
+      "name": "mobile: summary sheet uses nearly the full viewport height",
+      "ok": true,
+      "detail": "{\"card\": {\"top\": 8, \"bottom\": 836, \"h\": 828, \"w\": 374}, \"vh\": 844}"
+    },
+    {
+      "name": "mobile: summary body scrolls to the end of the checklist",
+      "ok": true,
+      "detail": "{\"bodyScrollTop\": 134, \"bodyClientH\": 609, \"bodyScrollH\": 743}"
+    },
+    {
+      "name": "mobile: last checklist item clears the footer with a bottom cushion (>= 20px)",
+      "ok": true,
+      "detail": "{\"lastItem\": {\"top\": 582, \"bottom\": 685, \"h\": 103, \"w\": 300}, \"lastText\": \"MEDICATION SAFETY Ask if the patient has questio\", \"body\": {\"top\": 104, \"bottom\": 713, \"h\": 609, \"w\": 372}, \"foot\": {\"top\": 713, \"bottom\": 835, \"h\": 122, \"w\": 372}}"
+    },
+    {
+      "name": "mobile: scrolled summary shows the full checklist heading + all items above the footer",
+      "ok": true,
+      "detail": "eck\nMEDICATION SAFETY\nAsk if the patient has questions about side effects or next steps\nStandard medication safety check"
+    },
+    {
+      "name": "mobile summary scrolled: touch targets >= 44x44 (49 elements checked)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile: summary closes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] console errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] page errors == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] failed network requests == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] HTTP >= 400 responses == 0",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "screenshots": [
+    "01_desktop_dark_home.png",
+    "02_desktop_dark_caption_high_confidence.png",
+    "03_desktop_dark_low_confidence.png",
+    "03b_desktop_dark_repeat_avatar.png",
+    "04_desktop_dark_staff_avatar.png",
+    "05_desktop_dark_visit_summary.png",
+    "06_desktop_light_flow.png",
+    "07_desktop_light_summary.png",
+    "08_desktop_camera_recorded.png",
+    "09_tablet_portrait_dark_flow.png",
+    "10_tablet_landscape_dark_flow.png",
+    "11_mobile_dark_home.png",
+    "12_mobile_dark_flow.png",
+    "13_mobile_dark_summary.png",
+    "13b_mobile_dark_summary_top.png",
+    "14_visit_summary_print.pdf",
+    "15_desktop_dark_gaze_compare.png",
+    "15a_desktop_dark_escalate_offer.png",
+    "15c_desktop_dark_summary_gaze_badge.png",
+    "16_desktop_dark_still_low_repeat.png",
+    "17a_mobile_dark_escalate_offer.png",
+    "17b_mobile_dark_gaze_compare.png",
+    "18a_tablet_portrait_dark_escalate_offer.png",
+    "18b_tablet_portrait_dark_gaze_compare.png",
+    "18c_tablet_portrait_dark_still_low_repeat.png",
+    "19_visit_summary_gaze_print.pdf",
+    "20_desktop_dark_livecopy_offer_stub.png",
+    "21_desktop_dark_livecopy_gaze_busy_stub.png",
+    "22_desktop_dark_offline_banner.png",
+    "23_mobile_dark_offline_banner.png",
+    "24_mobile_dark_offline_retry.png",
+    "25_mobile_dark_escalate_cta.png",
+    "26_desktop_dark_long_reply_fit.png",
+    "27_desktop_dark_xlong_reply_fit.png",
+    "28_mobile_dark_long_reply_fit.png",
+    "qa_report.json",
+    "visit_summary_gaze_sample.json",
+    "visit_summary_sample.json"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "app": "SignCounter",
+  "version": "2.7.1",
+  "exported_at": "2026-12-22T05:28:50.046Z",
+  "visit_id": "SC-20261222-R1SH",
+  "generated_at": "2026-12-22T05:28:45+00:00",
+  "mode": "demo",
+  "demo": true,
+  "turn_count": 2,
+  "timeline": [
+    {
+      "index": 1,
+      "speaker": "patient",
+      "kind": "message",
+      "role_label": "Patient (ASL → English)",
+      "time": "2026-12-22T05:28:44+00:00",
+      "time_short": "2:28 PM",
+      "text": "Hey, I'm confused. Can you help me?",
+      "confidence": 0.93,
+      "confidence_level": "high",
+      "model": "iris.5.glance",
+      "job_id": "demo_tr_ff47efc513"
+    },
+    {
+      "index": 2,
+      "speaker": "patient",
+      "kind": "message",
+      "role_label": "Patient (ASL → English)",
+      "time": "2026-12-22T05:28:44+00:00",
+      "time_short": "2:28 PM",
+      "text": "My phone is dead. I need to charge it before I leave.",
+      "confidence": 0.9750163265744576,
+      "confidence_level": "high",
+      "model": "iris.5.gaze",
+      "job_id": "demo_gaze_ok5o4n5xlk0",
+      "double_checked": true,
+      "gaze_recheck_badge": "Double-checked with Gaze (×2.4)",
+      "glance_job_id": "demo_tr_b80dae1d20",
+      "gaze_job_id": "demo_gaze_ok5o4n5xlk0",
+      "job_ids": [
+        "demo_tr_b80dae1d20",
+        "demo_gaze_ok5o4n5xlk0"
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "id": "std-allergy",
+      "category": "Medication safety",
+      "text": "Confirm allergies before dispensing or treatment",
+      "detail": "",
+      "source": "standard",
+      "source_turn": null,
+      "source_speaker": null,
+      "checked": false
+    },
+    {
+      "id": "std-instructions",
+      "category": "Medication safety",
+      "text": "Explain how and when to take each medicine — dose, timing, with food",
+      "detail": "",
+      "source": "standard",
+      "source_turn": null,
+      "source_speaker": null,
+      "checked": false
+    },
+    {
+      "id": "std-questions",
+      "category": "Medication safety",
+      "text": "Ask if the patient has questions about side effects or next steps",
+      "detail": "",
+      "source": "standard",
+      "source_turn": null,
+      "source_speaker": null,
+      "checked": false
+    }
+  ],
+  "notes": [
+    "No staff replies were signed in this visit."
+  ],
+  "text": "SignCounter — Visit Summary\nVisit ID: SC-20261222-R1SH\nGenerated: 2026-12-22T05:28:45+00:00\nMode: DEMO PREVIEW (simulated)\nTurns: 2\n\nCONVERSATION TIMELINE\n1. 2:28 PM · Patient (ASL → English) · relative score 93/100 (high) · job demo_tr_ff47efc513\n   Hey, I'm confused. Can you help me?\n2. 2:28 PM · Patient (ASL → English) · relative score 98/100 (high) · Double-checked with Gaze (×2.4) · glance job demo_tr_b80dae1d20 · gaze job demo_gaze_ok5o4n5xlk0\n   My phone is dead. I need to charge it before I leave.\n\nMEDICATION & CARE CHECKLIST\n[ ] Confirm allergies before dispensing or treatment (Medication safety)  [standard]\n[ ] Explain how and when to take each medicine — dose, timing, with food (Medication safety)  [standard]\n[ ] Ask if the patient has questions about side effects or next steps (Medication safety)  [standard]\n\nNOTES\n- No staff replies were signed in this visit.\n\nGenerated in this browser tab. Nothing is stored on a SignCounter server; this summary only exists until the tab is closed, unless you print or export it.",
+  "privacy": "Generated in this browser tab. Nothing is stored on a SignCounter server; this summary only exists until the tab is closed, unless you print or export it."
+}

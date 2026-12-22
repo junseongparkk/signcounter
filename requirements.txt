@@ -1,0 +1,3 @@
+# SignCounter runtime: Python 3.10+ standard library only — no pip packages required.
+# Optional, for the QA script only (scripts/visual_qa.py):
+#   playwright>=1.40

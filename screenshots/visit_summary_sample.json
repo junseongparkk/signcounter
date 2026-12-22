@@ -1,0 +1,152 @@
+{
+  "app": "SignCounter",
+  "version": "2.7.1",
+  "exported_at": "2026-12-22T05:28:32.597Z",
+  "visit_id": "SC-20261222-V1EL",
+  "generated_at": "2026-12-22T05:28:31+00:00",
+  "mode": "demo",
+  "demo": true,
+  "turn_count": 7,
+  "timeline": [
+    {
+      "index": 1,
+      "speaker": "patient",
+      "kind": "message",
+      "role_label": "Patient (ASL → English)",
+      "time": "2026-12-22T05:28:23+00:00",
+      "time_short": "2:28 PM",
+      "text": "Hey, I'm confused. Can you help me?",
+      "confidence": 0.93,
+      "confidence_level": "high",
+      "model": "iris.5.glance",
+      "job_id": "demo_tr_43d343fcf5"
+    },
+    {
+      "index": 2,
+      "speaker": "patient",
+      "kind": "message",
+      "role_label": "Patient (ASL → English)",
+      "time": "2026-12-22T05:28:24+00:00",
+      "time_short": "2:28 PM",
+      "text": "I am hungry. Can you give me food, please?",
+      "confidence": 0.9,
+      "confidence_level": "high",
+      "model": "iris.5.gaze",
+      "job_id": "demo_tr_6f7cbc9adc"
+    },
+    {
+      "index": 3,
+      "speaker": "patient",
+      "kind": "message",
+      "role_label": "Patient (ASL → English)",
+      "time": "2026-12-22T05:28:25+00:00",
+      "time_short": "2:28 PM",
+      "text": "My phone is dead. I need to ... my phone before I leave.",
+      "confidence": 0.46,
+      "confidence_level": "low",
+      "model": "iris.5.glance",
+      "job_id": "demo_tr_18c0b7ddbb"
+    },
+    {
+      "index": 4,
+      "speaker": "staff",
+      "kind": "prompt",
+      "role_label": "Counter prompt (English)",
+      "time": "2026-12-22T05:28:25+00:00",
+      "time_short": "2:28 PM",
+      "text": "Please repeat slowly.",
+      "confidence": null,
+      "confidence_level": "unknown",
+      "model": null,
+      "job_id": "demo_gen_562f102ccc"
+    },
+    {
+      "index": 5,
+      "speaker": "staff",
+      "kind": "message",
+      "role_label": "Staff (English → ASL)",
+      "time": "2026-12-22T05:28:29+00:00",
+      "time_short": "2:28 PM",
+      "text": "Take one tablet with food, twice a day.",
+      "confidence": null,
+      "confidence_level": "unknown",
+      "model": "demo-signing-avatar",
+      "job_id": "demo_gen_bfab3ee550"
+    },
+    {
+      "index": 6,
+      "speaker": "staff",
+      "kind": "message",
+      "role_label": "Staff (English → ASL)",
+      "time": "2026-12-22T05:28:30+00:00",
+      "time_short": "2:28 PM",
+      "text": "Do you have any allergies to medicine?",
+      "confidence": null,
+      "confidence_level": "unknown",
+      "model": "demo-signing-avatar",
+      "job_id": "demo_gen_7b4a7db5ab"
+    },
+    {
+      "index": 7,
+      "speaker": "staff",
+      "kind": "message",
+      "role_label": "Staff (English → ASL)",
+      "time": "2026-12-22T05:28:31+00:00",
+      "time_short": "2:28 PM",
+      "text": "Take this medicine after lunch, and call us if you feel dizzy.",
+      "confidence": null,
+      "confidence_level": "unknown",
+      "model": "demo-signing-avatar",
+      "job_id": "demo_gen_48f4d14ae7"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "x-med-instructions",
+      "category": "Medication",
+      "text": "Medication instructions: explain how and when to take it",
+      "detail": "Take one tablet with food, twice a day.",
+      "source": "visit",
+      "source_turn": 5,
+      "source_speaker": "staff",
+      "checked": true
+    },
+    {
+      "id": "q-allergy-asked",
+      "category": "Allergy",
+      "text": "Allergy question asked — the patient's answer is not recorded yet",
+      "detail": "Do you have any allergies to medicine?",
+      "source": "asked",
+      "source_turn": 6,
+      "source_speaker": "staff",
+      "checked": false
+    },
+    {
+      "id": "std-allergy",
+      "category": "Medication safety",
+      "text": "Confirm allergies before dispensing or treatment",
+      "detail": "",
+      "source": "standard",
+      "source_turn": null,
+      "source_speaker": null,
+      "checked": false
+    },
+    {
+      "id": "std-questions",
+      "category": "Medication safety",
+      "text": "Ask if the patient has questions about side effects or next steps",
+      "detail": "",
+      "source": "standard",
+      "source_turn": null,
+      "source_speaker": null,
+      "checked": false
+    }
+  ],
+  "notes": [
+    "Turn 3 had low confidence (relative score 46/100) — confirm the details with the patient before acting on them.",
+    "Turn 7: staff gave safety or side-effect advice (\"Take this medicine after lunch, and call us if you feel dizzy.\") — not a patient-reported symptom.",
+    "A repeat request was shown to the patient (turn 4)."
+  ],
+  "text": "SignCounter — Visit Summary\nVisit ID: SC-20261222-V1EL\nGenerated: 2026-12-22T05:28:31+00:00\nMode: DEMO PREVIEW (simulated)\nTurns: 7\n\nCONVERSATION TIMELINE\n1. 2:28 PM · Patient (ASL → English) · relative score 93/100 (high) · job demo_tr_43d343fcf5\n   Hey, I'm confused. Can you help me?\n2. 2:28 PM · Patient (ASL → English) · relative score 90/100 (high) · job demo_tr_6f7cbc9adc\n   I am hungry. Can you give me food, please?\n3. 2:28 PM · Patient (ASL → English) · relative score 46/100 (low) · job demo_tr_18c0b7ddbb\n   My phone is dead. I need to ... my phone before I leave.\n4. 2:28 PM · Counter prompt (English) · job demo_gen_562f102ccc\n   Please repeat slowly.\n5. 2:28 PM · Staff (English → ASL) · job demo_gen_bfab3ee550\n   Take one tablet with food, twice a day.\n6. 2:28 PM · Staff (English → ASL) · job demo_gen_7b4a7db5ab\n   Do you have any allergies to medicine?\n7. 2:28 PM · Staff (English → ASL) · job demo_gen_48f4d14ae7\n   Take this medicine after lunch, and call us if you feel dizzy.\n\nMEDICATION & CARE CHECKLIST\n[x] Medication instructions: explain how and when to take it (Medication)  [from turn 5]\n      \"Take one tablet with food, twice a day.\"\n[ ] Allergy question asked — the patient's answer is not recorded yet (Allergy)  [from turn 6]\n      \"Do you have any allergies to medicine?\"\n[ ] Confirm allergies before dispensing or treatment (Medication safety)  [standard]\n[ ] Ask if the patient has questions about side effects or next steps (Medication safety)  [standard]\n\nNOTES\n- Turn 3 had low confidence (relative score 46/100) — confirm the details with the patient before acting on them.\n- Turn 7: staff gave safety or side-effect advice (\"Take this medicine after lunch, and call us if you feel dizzy.\") — not a patient-reported symptom.\n- A repeat request was shown to the patient (turn 4).\n\nGenerated in this browser tab. Nothing is stored on a SignCounter server; this summary only exists until the tab is closed, unless you print or export it.",
+  "privacy": "Generated in this browser tab. Nothing is stored on a SignCounter server; this summary only exists until the tab is closed, unless you print or export it."
+}

@@ -1,0 +1,43 @@
+# Render Blueprint — SignCounter (IRIS 5 Hackathon submission)
+# Docs: https://render.com/docs/blueprint-spec
+#
+# Deploy: Render Dashboard -> New + -> Blueprint -> select this repository.
+# Render reads this file, asks for SIGNSPEAK_API_KEY (sync: false), then builds
+# and serves https://<service-name>.onrender.com.
+#
+# Free plan notes:
+# - Spins down after 15 minutes without traffic (first visit ~1 min cold start).
+# - Keep it awake during judging with a 5-minute HTTP monitor on /api/health
+#   (see DEPLOY_QUICKSTART.md, step 4).
+
+services:
+  - type: web
+    name: signcounter
+    runtime: python
+    plan: free
+    region: singapore
+    branch: main
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 server.py
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    envVars:
+      # Secret — entered in the Render dashboard on first Blueprint sync, never committed.
+      - key: SIGNSPEAK_API_KEY
+        sync: false
+      # Runtime version + optional Sign-Speak avatar model override.
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: SIGNSPEAK_SLG_MODEL
+        value: slg.3.md
+      # Render is a single proxy hop in front of the app. Trust the right-most
+      # X-Forwarded-For value so each visitor gets their own rate-limit bucket
+      # (without this, every visitor shares the proxy socket address bucket).
+      - key: SIGNCOUNTER_TRUST_PROXY_HOPS
+        value: "1"
+      # Optional overrides (defaults already match):
+      # - key: SIGNSPEAK_BASE_URL
+      #   value: https://api.sign-speak.com/v1
+      # - key: SIGNCOUNTER_HTTP_TIMEOUT_S
+      #   value: "45"
+      # Do NOT set SIGNCOUNTER_MODE: a configured key selects live mode automatically.

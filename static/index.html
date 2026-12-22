@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="SignCounter is a two-way ASL ↔ English counter kiosk for clinics and pharmacies. Deaf patients sign, staff read instant captions, and replies are signed back.">
+  <meta name="theme-color" content="#07080B">
+  <title>SignCounter — Two-way ASL ↔ English counter</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#counter">Skip to counter</a>
+
+  <!-- Icon sprite (inline, no external requests) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v12"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M6 4l14 8-14 8z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V7"/><path d="M6.5 11.5L12 6.5l5.5 5"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
+      </span>
+      <div class="brand__text">
+        <h1 class="brand__name">SignCounter</h1>
+        <span class="brand__sub">Two-way ASL ↔ English counter for clinics &amp; pharmacies</span>
+      </div>
+    </div>
+    <div class="topbar__controls">
+      <span id="modeBadge" class="mode-badge" data-mode="demo">
+        <span class="mode-badge__dot" aria-hidden="true"></span>
+        <span id="modeBadgeText">DEMO PREVIEW</span>
+      </span>
+      <button id="themeToggle" class="icon-btn" type="button" aria-pressed="false">
+        <svg class="ico" aria-hidden="true"><use id="themeIconUse" href="#i-sun"/></svg>
+        <span id="themeLabel">Light</span>
+      </button>
+      <button id="newVisitBtn" class="btn btn--ghost btn--sm" type="button">
+        <svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>
+        New visit
+      </button>
+      <button id="summaryBtn" class="btn btn--outline btn--sm" type="button" aria-haspopup="dialog">
+        Visit summary
+        <span class="count-pill" id="turnCount" aria-label="turns in this visit">0</span>
+      </button>
+    </div>
+  </header>
+
+  <div id="modeNotice" class="notice" data-mode="demo" role="status">
+    <svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg>
+    <span id="modeNoticeText">DEMO PREVIEW — captions and avatar replies are simulated on this device. No audio or video leaves your browser.</span>
+  </div>
+
+  <!-- Offline banner: shown only when the browser reports no connection (role=alert) -->
+  <div id="offlineNotice" class="notice notice--offline" role="alert" hidden>
+    <svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg>
+    <span id="offlineNoticeText">You're offline — SignCounter can't reach the server right now. This visit stays in this browser tab. Captions resume when the connection returns.</span>
+  </div>
+
+  <main id="counter" class="counter" tabindex="-1">
+    <!-- ====================== STICKY COUNTER MIRROR (narrow screens) ====================== -->
+    <aside id="mirrorBar" class="mirror-bar" data-direction="idle" aria-label="Two-way counter mirror">
+      <div class="mirror-bar__content">
+        <span class="mirror-bar__eyebrow" id="mirrorLabel">Counter mirror</span>
+        <p class="mirror-bar__caption" id="mirrorCaption">Patient signs above · staff reply below.</p>
+      </div>
+      <div class="mirror-bar__actions">
+        <button id="jumpPatientBtn" class="btn btn--tiny" type="button">↑ Patient signs</button>
+        <button id="jumpStaffBtn" class="btn btn--tiny" type="button">↓ Staff reply</button>
+      </div>
+    </aside>
+
+    <!-- ============================ PATIENT (DEAF) ============================ -->
+    <section class="panel panel--patient" aria-labelledby="patientTitle">
+      <header class="panel__head">
+        <div class="panel__title-wrap">
+          <span class="step" aria-hidden="true">1</span>
+          <div>
+            <h2 id="patientTitle">Patient signs</h2>
+            <p class="panel__sub">American Sign Language → English caption</p>
+          </div>
+        </div>
+        <div class="model-pick">
+          <span id="modelLabel" class="eyebrow">Recognition model</span>
+          <div class="segmented" role="group" aria-labelledby="modelLabel">
+            <button type="button" class="segmented__btn" data-model="iris.5.glance" aria-pressed="true">Glance</button>
+            <button type="button" class="segmented__btn" data-model="iris.5.gaze" aria-pressed="false">Gaze</button>
+          </div>
+          <p id="modelNote" class="model-pick__note">Balanced speed and accuracy</p>
+        </div>
+      </header>
+
+      <div class="source-row">
+        <button id="recordBtn" class="btn btn--primary" type="button">
+          <svg class="ico" aria-hidden="true"><use id="recordIconUse" href="#i-camera"/></svg>
+          <span id="recordLabel">Record sign</span>
+        </button>
+        <button id="uploadBtn" class="btn btn--surface" type="button">
+          <svg class="ico" aria-hidden="true"><use href="#i-upload"/></svg>
+          Upload video
+        </button>
+        <input id="fileInput" type="file" accept="video/*,.mp4,.mov,.webm,.m4v" class="sr-only" tabindex="-1" aria-hidden="true">
+      </div>
+
+      <div class="clips-block">
+        <div class="clips-head">
+          <span class="eyebrow" id="clipsLabel">Sample ASL clips — tap to translate</span>
+          <span class="clips-attr" id="clipsAttr">Sign-Speak SDK samples</span>
+        </div>
+        <div id="clipList" class="clips" role="group" aria-labelledby="clipsLabel"></div>
+      </div>
+
+      <div class="stage stage--patient" id="patientStage" data-state="empty" aria-busy="false">
+        <div class="stage__preview" id="patientPreview" hidden>
+          <video id="patientVideo" class="stage__video" playsinline controls muted hidden></video>
+          <video id="camPreview" class="stage__video" playsinline muted autoplay hidden></video>
+          <span class="preview-tag" id="patientPreviewTag">Clip preview</span>
+        </div>
+
+        <div class="result__top" id="patientResultTop" hidden>
+          <span class="tag-pill">English caption</span>
+          <span class="sim-note" id="patientSimNote" hidden>Simulated · DEMO PREVIEW</span>
+        </div>
+
+        <p id="patientCaption" class="caption caption--xl is-placeholder" aria-live="polite" aria-atomic="true">Your caption will appear here in large text.</p>
+
+        <div class="result__meta" id="patientMeta" hidden>
+          <span id="patientConfidence" class="badge" data-level="unknown">Confidence</span>
+          <span id="patientModelChip" class="chip chip--model"></span>
+          <span id="patientTimeChip" class="chip"></span>
+          <span id="patientJobChip" class="chip chip--job" hidden></span>
+          <button id="replayVoiceBtn" class="btn btn--tiny" type="button">
+            <svg class="ico" aria-hidden="true"><use href="#i-volume"/></svg>
+            Replay voice
+          </button>
+          <button id="copyCaptionBtn" class="btn btn--tiny" type="button">
+            <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>
+            Copy caption
+          </button>
+        </div>
+
+        <div class="escalate-card" id="escalateCard" role="group" aria-labelledby="escalateTitle" hidden>
+          <span class="escalate-card__icon" aria-hidden="true">
+            <svg class="ico" aria-hidden="true"><use href="#i-up"/></svg>
+          </span>
+          <div class="escalate-card__body">
+            <h3 id="escalateTitle">Want a closer read on this caption?</h3>
+            <p id="escalateSub">Gaze reads the same clip in more detail (1.2 vs 0.5 credits/min).</p>
+            <p class="escalate-card__cost" id="escalateCost"></p>
+            <div class="escalate-card__row">
+              <button id="escalateBtn" class="btn btn--primary" type="button" aria-describedby="escalateCost">
+                <svg class="ico" aria-hidden="true"><use href="#i-up"/></svg>
+                <span id="escalateBtnLabel">Re-check with Gaze (higher detail · 2.4×)</span>
+              </button>
+            </div>
+            <p class="escalate-card__status" id="escalateStatus" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <section class="compare-card" id="compareCard" aria-labelledby="compareTitle" hidden>
+          <div class="compare-card__head">
+            <h3 id="compareTitle" tabindex="-1">Same clip · two recognition models</h3>
+            <span class="compare-card__delta" id="compareDelta"></span>
+          </div>
+          <div class="compare-grid">
+            <div class="cmp-col" id="compareGlance">
+              <p class="cmp-col__label">First pass · Glance</p>
+              <span class="badge cmp-col__badge" id="compareGlanceBadge" data-level="unknown"></span>
+              <p class="cmp-col__text" id="compareGlanceText"></p>
+              <p class="cmp-col__meta" id="compareGlanceMeta"></p>
+              <p class="cmp-col__job" id="compareGlanceJob"></p>
+            </div>
+            <div class="cmp-col cmp-col--gaze" id="compareGaze">
+              <p class="cmp-col__label">Re-check · Gaze ×2.4</p>
+              <span class="badge cmp-col__badge" id="compareGazeBadge" data-level="unknown"></span>
+              <p class="cmp-col__text" id="compareGazeText"></p>
+              <p class="cmp-col__meta" id="compareGazeMeta"></p>
+              <p class="cmp-col__job" id="compareGazeJob"></p>
+            </div>
+          </div>
+          <p class="compare-card__note" id="compareNote"></p>
+        </section>
+
+        <div class="low-callout" id="lowCallout" hidden role="group" aria-labelledby="lowTitle">
+          <span class="low-callout__icon" aria-hidden="true">!</span>
+          <div class="low-callout__body">
+            <h3 id="lowTitle">Low confidence — please repeat slowly</h3>
+            <p id="lowBody">Face the camera, sign one short sentence, and keep both hands in frame.</p>
+          </div>
+          <div class="low-callout__actions">
+            <button id="repeatBtn" class="btn btn--low-secondary" type="button">
+              <svg class="ico" aria-hidden="true"><use href="#i-repeat"/></svg>
+              Please repeat slowly
+            </button>
+            <label class="switch switch--compact">
+              <input type="checkbox" id="repeatSignToggle" role="switch" checked>
+              <span class="switch__ui" aria-hidden="true"></span>
+              <span class="switch__label">Also sign it for the patient<small id="repeatSignHint">On by default — plays "Please repeat slowly." as a signing avatar reply</small></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="repeat-sign" id="repeatSign" hidden aria-label="Signed repeat request">
+          <div class="avatar-frame avatar-frame--repeat" id="repeatFrame">
+            <div class="avatar-sim" id="repeatSim" aria-hidden="true"></div>
+            <video id="repeatVideo" class="avatar-video" playsinline controls muted hidden aria-label="Signing avatar asking the patient to repeat slowly"></video>
+            <span class="avatar-frame__badge" id="repeatBadge">Simulated avatar · DEMO PREVIEW</span>
+          </div>
+          <div class="busy" id="repeatSignBusy" hidden>
+            <span class="spinner" aria-hidden="true"></span>
+            <div>
+              <p class="busy__title">Signing the repeat request…</p>
+              <p class="busy__sub" id="repeatSignBusySub">Please repeat slowly.</p>
+            </div>
+          </div>
+          <p class="repeat-sign__note" id="repeatSignNote">Signing avatar — “Please repeat slowly.”</p>
+          <p class="error-note" id="repeatSignError" hidden role="alert">
+            <svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg>
+            <span id="repeatSignErrorText"></span>
+            <button id="repeatSignErrorClose" class="btn btn--tiny" type="button">Dismiss</button>
+          </p>
+        </div>
+
+        <div class="busy" id="patientBusy" hidden>
+          <span class="spinner" aria-hidden="true"></span>
+          <div>
+            <p class="busy__title" id="patientBusyTitle">Translating ASL…</p>
+            <p class="busy__sub" id="patientBusySub">Uploading clip → reading signs → writing caption</p>
+            <p class="busy__eta" id="patientBusyEta" hidden></p>
+          </div>
+        </div>
+
+        <div class="stage__empty" id="patientEmpty">
+          <svg class="ico" aria-hidden="true"><use href="#i-hand"/></svg>
+          <p id="patientEmptyText">Choose a sample clip, upload a video, or record a sign. The English caption appears here — big and high-contrast.</p>
+        </div>
+
+        <p class="error-note" id="patientError" hidden role="alert">
+          <svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg>
+          <span id="patientErrorText"></span>
+          <button id="patientRetryBtn" class="btn btn--tiny" type="button" hidden>Try again</button>
+          <button id="patientErrorClose" class="btn btn--tiny" type="button">Dismiss</button>
+        </p>
+      </div>
+
+      <!-- Global live region (outside every hidden card) so screen readers hear Smart Escalate completion and still-low updates -->
+      <p id="escalateAnnounce" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+
+      <div class="panel__foot">
+        <label class="switch">
+          <input type="checkbox" id="ttsToggle" role="switch">
+          <span class="switch__ui" aria-hidden="true"></span>
+          <span class="switch__label">Read captions aloud for staff<small>Off by default · browser voice · stays on this device</small></span>
+        </label>
+      </div>
+    </section>
+
+    <!-- ============================ STAFF (HEARING) ============================ -->
+    <section class="panel panel--staff" aria-labelledby="staffTitle">
+      <header class="panel__head">
+        <div class="panel__title-wrap">
+          <span class="step step--staff" aria-hidden="true">2</span>
+          <div>
+            <h2 id="staffTitle">Staff replies</h2>
+            <p class="panel__sub">English → signing avatar reply with patient caption</p>
+          </div>
+        </div>
+        <span class="panel__aside" id="avatarAside">Sign-Speak avatar · slg.3.md</span>
+      </header>
+
+      <div class="phrases-block">
+        <div class="clips-head">
+          <span class="eyebrow" id="phrasesLabel">Quick phrases — tap to sign</span>
+        </div>
+        <div id="phraseList" class="phrases" role="group" aria-labelledby="phrasesLabel"></div>
+      </div>
+
+      <div class="composer">
+        <label class="sr-only" for="staffInput">Message for the patient in English</label>
+        <textarea id="staffInput" class="composer__input" rows="2" maxlength="500" placeholder="Type a message, or tap a quick phrase above…" aria-describedby="staffCounter"></textarea>
+        <div class="composer__row">
+          <span id="staffCounter" class="counter-chars">0 / 500</span>
+          <button id="clearInputBtn" class="btn btn--ghost btn--sm" type="button">Clear</button>
+          <button id="signBtn" class="btn btn--primary" type="button" disabled>
+            <svg class="ico" aria-hidden="true"><use href="#i-hand"/></svg>
+            Show in ASL
+          </button>
+        </div>
+      </div>
+
+      <div class="stage stage--staff" id="staffStage" data-state="empty" aria-busy="false">
+        <div class="avatar-frame" id="avatarFrame" hidden>
+          <div class="avatar-sim" id="avatarSim" aria-hidden="true">
+            <svg class="signer" viewBox="0 0 360 220" preserveAspectRatio="xMidYMid slice" role="presentation" focusable="false">
+              <defs>
+                <radialGradient id="signerGlow" cx="50%" cy="28%" r="80%">
+                  <stop offset="0%" class="signer__bg-start"/>
+                  <stop offset="100%" class="signer__bg-end"/>
+                </radialGradient>
+              </defs>
+              <rect width="360" height="220" fill="url(#signerGlow)"/>
+              <path class="signer__body" d="M66 220 C72 170 112 150 180 150 C248 150 288 170 294 220 Z"/>
+              <rect class="signer__body" x="163" y="124" width="34" height="36" rx="15"/>
+              <circle class="signer__head" cx="180" cy="94" r="42"/>
+              <circle class="signer__ink" cx="164" cy="88" r="4.6"/>
+              <circle class="signer__ink" cx="196" cy="88" r="4.6"/>
+              <path class="signer__ink" d="M164 110 Q180 122 196 110" fill="none" stroke-width="5" stroke-linecap="round"/>
+              <g class="signer__arm signer__arm--l">
+                <path d="M120 176 C98 166 86 144 94 116" stroke-width="22" stroke-linecap="round"/>
+                <circle class="signer__hand" cx="96" cy="110" r="15"/>
+              </g>
+              <g class="signer__arm signer__arm--r">
+                <path d="M240 176 C262 166 274 144 266 116" stroke-width="22" stroke-linecap="round"/>
+                <circle class="signer__hand" cx="264" cy="110" r="15"/>
+              </g>
+              <path class="signer__motion" d="M58 96 q-10 22 2 42" stroke-width="5"/>
+              <path class="signer__motion" d="M302 96 q10 22 -2 42" stroke-width="5"/>
+            </svg>
+          </div>
+          <video id="avatarVideo" class="avatar-video" playsinline controls hidden aria-label="Signing avatar video for the staff reply"></video>
+          <span class="avatar-frame__badge" id="avatarBadge">Simulated avatar · DEMO PREVIEW</span>
+        </div>
+
+        <div class="result__top" id="staffResultTop" hidden>
+          <span class="tag-pill tag-pill--staff">Caption shown to the patient</span>
+          <span class="sim-note" id="staffSimNote" hidden>Simulated · DEMO PREVIEW</span>
+        </div>
+
+        <p id="staffCaption" class="caption caption--staff is-placeholder" aria-live="polite" aria-atomic="true">The signed reply and its large caption will appear here for the patient.</p>
+
+        <div class="result__meta" id="staffMeta" hidden>
+          <span id="staffModelChip" class="chip chip--model"></span>
+          <span id="staffDurationChip" class="chip"></span>
+          <span id="staffJobChip" class="chip chip--job" hidden></span>
+          <button id="replaySignBtn" class="btn btn--tiny" type="button">
+            <svg class="ico" aria-hidden="true"><use href="#i-repeat"/></svg>
+            Replay sign
+          </button>
+        </div>
+
+        <div class="busy" id="staffBusy" hidden>
+          <span class="spinner" aria-hidden="true"></span>
+          <div>
+            <p class="busy__title" id="staffBusyTitle">Signing with the Sign-Speak avatar…</p>
+            <p class="busy__sub" id="staffBusySub">Generating a signing video and patient caption</p>
+          </div>
+        </div>
+
+        <div class="stage__empty" id="staffEmpty">
+          <svg class="ico" aria-hidden="true"><use href="#i-people"/></svg>
+          <p>Tap a quick phrase or type a message, then press <strong>Show in ASL</strong>. The avatar signs it and the patient reads the large caption card.</p>
+        </div>
+
+        <p class="error-note" id="staffError" hidden role="alert">
+          <svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg>
+          <span id="staffErrorText"></span>
+          <button id="staffErrorClose" class="btn btn--tiny" type="button">Dismiss</button>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================ VISIT TIMELINE ============================ -->
+    <section class="visit-strip" aria-labelledby="timelineTitle">
+      <header class="visit-strip__head">
+        <h2 id="timelineTitle">Visit timeline</h2>
+        <span id="timelineMeta" class="visit-strip__meta">No turns yet</span>
+        <button id="openSummaryLink" class="btn btn--outline btn--sm" type="button" aria-haspopup="dialog">
+          Open visit summary
+        </button>
+      </header>
+      <ol id="timelineList" class="timeline"></ol>
+      <p id="timelineEmpty" class="timeline__empty">Turns appear here as you talk — patient caption, staff reply, and repeat requests. This visit stays in this browser tab only.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>SignCounter</strong> · Built for the IRIS 5 Hackathon with the Sign-Speak API (iris.5 recognition · <code>ase</code> → <code>en</code> · signing avatar). Sample clips are Sign-Speak's official SDK sample sentences, used with attribution.</p>
+    <p>Privacy: this visit lives only in this browser tab. No audio, video, or transcript is saved on a SignCounter server.</p>
+  </footer>
+
+  <!-- Visit summary dialog -->
+  <dialog id="summaryDialog" class="sheet" aria-labelledby="summaryTitle">
+    <div class="sheet__card">
+      <div class="sheet__head">
+        <div>
+          <h2 id="summaryTitle">Visit summary</h2>
+          <p id="summaryMeta" class="sheet__sub"></p>
+        </div>
+        <button id="summaryCloseBtn" class="icon-btn" type="button" aria-label="Close visit summary">
+          <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <div class="sheet__body">
+        <section class="sheet__col" aria-labelledby="sumTimelineTitle">
+          <h3 id="sumTimelineTitle">Conversation timeline</h3>
+          <p id="summaryEmpty" class="timeline__empty" hidden>No turns yet. Translate a patient sign or sign a staff reply, then open the summary.</p>
+          <ol id="summaryTimeline" class="sum-timeline"></ol>
+        </section>
+        <section class="sheet__col" aria-labelledby="sumChecklistTitle">
+          <h3 id="sumChecklistTitle">Medication &amp; care checklist</h3>
+          <ul id="summaryChecklist" class="checklist"></ul>
+          <div id="summaryNotesWrap" hidden>
+            <h3>Notes</h3>
+            <ul id="summaryNotes" class="notes"></ul>
+          </div>
+        </section>
+      </div>
+      <div class="sheet__foot">
+        <p class="sheet__privacy">
+          <svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg>
+          <span id="summaryPrivacy">Generated in this browser tab. Nothing is stored on a SignCounter server.</span>
+        </p>
+        <div class="sheet__actions">
+          <button id="printBtn" class="btn btn--surface btn--sm" type="button">
+            <svg class="ico" aria-hidden="true"><use href="#i-printer"/></svg>
+            Print
+          </button>
+          <button id="copySummaryBtn" class="btn btn--surface btn--sm" type="button">
+            <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>
+            Copy text
+          </button>
+          <button id="exportJsonBtn" class="btn btn--primary btn--sm" type="button">
+            <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
+            Export JSON
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

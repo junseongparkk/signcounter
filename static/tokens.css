@@ -1,0 +1,128 @@
+/* ==========================================================================
+   SignCounter design tokens
+   Every text/background pair is verified against WCAG 2.1 AAA (>= 7:1) in
+   tests/test_contrast_static.py. Change a value here -> run the tests.
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #07080B;
+  --bg-grad-1: rgba(10, 132, 255, 0.22);
+  --bg-grad-2: rgba(94, 92, 230, 0.17);
+  --bg-grad-3: rgba(48, 209, 88, 0.08);
+  --topbar-bg: rgba(7, 8, 11, 0.82);
+  --scrim: rgba(2, 3, 6, 0.78);
+
+  --surface: #101218;
+  --surface-2: #171A22;
+  --surface-3: #20242F;
+  --line: #2C3140;
+  --line-strong: #4A5269;
+
+  --text: #F5F7FA;
+  --text-2: #B9C0CF;
+  --text-3: #9AA3B5;
+
+  --focus: #FFD60A;
+
+  --accent: #FFD60A;
+  --accent-hover: #FFE066;
+  --accent-ink: #0A0A0A;
+
+  --blue: #6EB1FF;
+  --blue-tint: #0F2748;
+  --blue-tint-text: #9CC8FF;
+  --blue-line: #2F5FA8;
+
+  --mint: #5CE1C0;
+  --staff-tint: #0E2E2A;
+  --staff-tint-text: #5CE1C0;
+  --staff-line: #26705F;
+
+  --warn-text: #FFD166;
+  --danger-fill: #8F1D17;
+  --danger-tint: #431A1D;
+  --danger-text: #FFB3B3;
+  --danger-line: #E5484D;
+
+  --badge-high-bg: #123B2A;
+  --badge-high-text: #7DF0B7;
+  --badge-high-line: #2E8B60;
+
+  --badge-medium-bg: #3B2F10;
+  --badge-medium-text: #FFD166;
+  --badge-medium-line: #9A7B1E;
+
+  --badge-low-bg: #431A1D;
+  --badge-low-text: #FFB3B3;
+  --badge-low-line: #E5484D;
+
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 24px 60px rgba(0, 0, 0, 0.45);
+  --shadow-pop: 0 40px 120px rgba(0, 0, 0, 0.72);
+
+  --radius-xl: 30px;
+  --radius-lg: 22px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #F5F5F7;
+  --bg-grad-1: rgba(10, 71, 168, 0.12);
+  --bg-grad-2: rgba(11, 90, 58, 0.10);
+  --bg-grad-3: rgba(94, 92, 230, 0.08);
+  --topbar-bg: rgba(245, 245, 247, 0.88);
+  --scrim: rgba(20, 24, 40, 0.48);
+
+  --surface: #FFFFFF;
+  --surface-2: #ECEEF2;
+  --surface-3: #E2E5EC;
+  --line: #C5CAD4;
+  --line-strong: #8E96A6;
+
+  --text: #1D1D1F;
+  --text-2: #3F434C;
+  --text-3: #4A4F5A;
+
+  --focus: #0A47A8;
+
+  --accent: #FFC400;
+  --accent-hover: #FFD23D;
+  --accent-ink: #0A0A0A;
+
+  --blue: #0A47A8;
+  --blue-tint: #DCE9FB;
+  --blue-tint-text: #0A3A82;
+  --blue-line: #9DBDE8;
+
+  --mint: #0B5A3A;
+  --staff-tint: #D6F5EC;
+  --staff-tint-text: #0A4F3B;
+  --staff-line: #8ACDB8;
+
+  --warn-text: #5C3600;
+  --danger-fill: #8F1D17;
+  --danger-tint: #FFE3E3;
+  --danger-text: #7A1512;
+  --danger-line: #C43D2E;
+
+  --badge-high-bg: #DDF5E8;
+  --badge-high-text: #0B5A3A;
+  --badge-high-line: #6FB596;
+
+  --badge-medium-bg: #FFF1CC;
+  --badge-medium-text: #5C3600;
+  --badge-medium-line: #C99A2E;
+
+  --badge-low-bg: #FFE3E3;
+  --badge-low-text: #8A1C1C;
+  --badge-low-line: #D98080;
+
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 18px 50px rgba(20, 24, 40, 0.10);
+  --shadow-pop: 0 30px 90px rgba(20, 24, 40, 0.26);
+}
